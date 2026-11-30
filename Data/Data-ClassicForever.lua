@@ -100,6 +100,7 @@ local RANDOM = ALC["Random"]
 local SUMMON = ALC["Summon"]
 local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
+local OPTIONAL = ALC["Optional"]
 
 db.AtlasMaps = {
 	--************************************************
@@ -439,16 +440,16 @@ db.AtlasMaps = {
 		{ ORNG..ALC["Attunement Required"] },
 		{ ORNG..REPUTATION..COLON..getFactionName("Hydraxian Waterlords", 749) },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Lucifron", 1519), 1519 }, -- 663
-		{ WHIT.." 2) "..getBossName("Magmadar", 1520), 1520 }, -- 664
-		{ WHIT.." 3) "..getBossName("Gehennas", 1521), 1521 }, -- 665
-		{ WHIT.." 4) "..getBossName("Garr", 1522), 1522 }, -- 666
-		{ WHIT.." 5) "..getBossName("Shazzrah", 1523), 1523 }, -- 667
-		{ WHIT.." 6) "..getBossName("Baron Geddon", 1524), 1524 }, -- 668
-		{ WHIT.." 7) "..getBossName("Golemagg the Incinerator", 1526), 1526 }, -- 670
-		{ WHIT.." 8) "..getBossName("Sulfuron Harbinger", 1525), 1525 }, -- 669
-		{ WHIT.." 9) "..getBossName("Majordomo Executus", 1527), 1527 }, -- 671
-		{ WHIT.."10) "..getBossName("Ragnaros", 1528), 1528 }, -- 672
+		{ WHIT.." 1) "..getCreatureName("Lucifron", 12118), 12118 }, -- 663
+		{ WHIT.." 2) "..getCreatureName("Magmadar", 11982), 11982 }, -- 664
+		{ WHIT.." 3) "..getCreatureName("Gehennas", 12259), 12259 }, -- 665
+		{ WHIT.." 4) "..getCreatureName("Garr", 12057), 12057 }, -- 666
+		{ WHIT.." 5) "..getCreatureName("Shazzrah", 12264), 12264 }, -- 667
+		{ WHIT.." 6) "..getCreatureName("Baron Geddon", 12056), 12056 }, -- 668
+		{ WHIT.." 7) "..getCreatureName("Golemagg the Incinerator", 11988), 11988 }, -- 670
+		{ WHIT.." 8) "..getCreatureName("Sulfuron Harbinger", 12098), 12098 }, -- 669
+		{ WHIT.." 9) "..getCreatureName("Majordomo Executus", 12018), 12018 }, -- 671
+		{ WHIT.."10) "..getCreatureName("Ragnaros", 11502), 11502 }, -- 672
 	},
 	CF_RuinsofLordaeron = {
 		ZoneName = { BZ["Ruins of Lordaeron"] },
@@ -499,8 +500,8 @@ db.AtlasMaps = {
 		Acronym = L["Lib"],
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE },
-		{ WHIT.." 1) "..getBossName("Houndmaster Loksey") }, -- 446
-		{ WHIT.." 2) "..getBossName("Arcanist Doan") }, -- 447
+		{ WHIT.." 1) "..getCreatureName("Houndmaster Loksey", 3974), 3974 }, -- 446
+		{ WHIT.." 2) "..getCreatureName("Arcanist Doan", 6487), 6487 }, -- 447
 	},
 	CL_SMArmory = {
 		ZoneName = { BZ["Scarlet Monastery"]..COLON..L["Armory"] },
@@ -512,7 +513,7 @@ db.AtlasMaps = {
 		Acronym = L["Armory"],
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE },
-		{ WHIT.." 1) "..getBossName("Herod") }, -- 448
+		{ WHIT.." 1) "..getCreatureName("Herod", 3975), 3975 }, -- 448
 	},
 	CL_SMCathedral = {
 		ZoneName = { BZ["Scarlet Monastery"]..COLON..L["Cathedral"] },
@@ -524,9 +525,9 @@ db.AtlasMaps = {
 		Acronym = L["Cath"],
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE },
-		{ WHIT.." 1) "..getBossName("High Inquisitor Fairbanks") }, -- 449
-		{ WHIT.." 2) "..getBossName("Scarlet Commander Mograine") },
-		{ WHIT.." 3) "..getBossName("High Inquisitor Whitemane") }, -- 450
+		{ WHIT.." 1) "..getCreatureName("High Inquisitor Fairbanks", 4542), 4542 }, -- 449
+		{ WHIT.." 2) "..getCreatureName("Scarlet Commander Mograine", 3976), 3976 },
+		{ WHIT.." 3) "..getCreatureName("High Inquisitor Whitemane", 3977), 3977 }, -- 450
 	},
 	CL_SMGraveyard = {
 		ZoneName = { BZ["Scarlet Monastery"]..COLON..ALC["Graveyard"] },
@@ -537,12 +538,12 @@ db.AtlasMaps = {
 		Acronym = L["GY"],
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE },
-		{ WHIT.." 1) "..getBossName("Interrogator Vishas") }, -- 444
-		{ WHIT..INDENT..L["Vorrel Sengutz"] },
-		{ WHIT.." 2) "..getBossName("Ironspine")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 3) "..getBossName("Azshir the Sleepless")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 4) "..getBossName("Fallen Champion")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 5) "..getBossName("Bloodmage Thalnos") }, -- 2779
+		{ WHIT.." 1) "..getCreatureName("Interrogator Vishas", 3983), 3983 }, -- 444
+		{ WHIT..INDENT..getCreatureName("Vorrel Sengutz", 3981), 3981 },
+		{ WHIT.." 2) "..getCreatureName("Ironspine", 6489)..L_PAREN..RARE..R_PAREN, 6489 },
+		{ WHIT.." 3) "..getCreatureName("Azshir the Sleepless", 6490)..L_PAREN..RARE..R_PAREN, 6490 },
+		{ WHIT.." 4) "..getCreatureName("Fallen Champion", 6488)..L_PAREN..RARE..R_PAREN, 6488 },
+		{ WHIT.." 5) "..getCreatureName("Bloodmage Thalnos", 4543), 4543 }, -- 2779
 	},
 	CL_Scholomance = {
 		ZoneName = { BZ["Scholomance"] },
@@ -553,35 +554,33 @@ db.AtlasMaps = {
 		Acronym = L["Scholo"],
 		WorldMapID = 289,
 		Module = "Atlas_ClassicWoW",
-		{ ORNG..ALC["Key"]..COLON..L["Blood of Innocents"]..L_PAREN..getBossName("Kirtonos the Herald")..R_PAREN },
-		{ ORNG..ALC["Key"]..COLON..L["Divination Scryer"]..L_PAREN..getBossName("Death Knight Darkreaver")..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..L["Blood of Innocents"]..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..L["Divination Scryer"]..L_PAREN..getCreatureName("Death Knight Darkreaver", 14516)..R_PAREN },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B-C) "..ALC["Stairs"] },
-		{ WHIT.." 1) "..getBossName("Blood Steward of Kirtonos") },
+		{ WHIT.." 1) "..getCreatureName("Blood Steward of Kirtonos", 14861) },
 		{ WHIT..INDENT..L["The Deed to Southshore"] },
-		{ WHIT.." 2) "..getBossName("Kirtonos the Herald")..L_PAREN..ALC["Summon"]..R_PAREN },
-		{ WHIT.." 3) "..getBossName("Jandice Barov") }, -- 2804
+		{ WHIT.." 2) "..getCreatureName("Kirtonos the Herald", 10506)..L_PAREN..SUMMON..R_PAREN },
+		{ WHIT.." 3) "..getCreatureName("Jandice Barov", 10503) }, -- 2804
 		{ WHIT.." 4) "..L["The Deed to Tarren Mill"] },
-		{ WHIT.." 5) "..getBossName("Rattlegore")..L_PAREN..ALC["Lower"]..R_PAREN }, -- 2811
-		{ WHIT..INDENT..getBossName("Death Knight Darkreaver")..L_PAREN..ALC["Summon"]..R_PAREN },
-		{ WHIT.." 6) "..getBossName("Marduk Blackpool") }, -- 2809
-		{ WHIT..INDENT..getBossName("Vectus") }, -- 2813
-		{ WHIT.." 7) "..getBossName("Ras Frostwhisper") },
+		{ WHIT.." 5) "..getCreatureName("Rattlegore", 11622)..L_PAREN..ALC["Lower"]..R_PAREN }, -- 2811
+		{ WHIT..INDENT..getCreatureName("Death Knight Darkreaver", 14516)..L_PAREN..SUMMON..R_PAREN },
+		{ WHIT.." 6) "..getCreatureName("Marduk Blackpool", 10433) }, -- 2809
+		{ WHIT..INDENT..getCreatureName("Vectus", 10432) }, -- 2813
+		{ WHIT.." 7) "..getCreatureName("Ras Frostwhisper", 10508) },
 		{ WHIT..INDENT..L["The Deed to Brill"] },
-		{ WHIT..INDENT..getBossName("Kormok")..L_PAREN..ALC["Summon"]..R_PAREN }, -- 3055
-		{ WHIT.." 8) "..getBossName("Instructor Malicia") }, -- 2803
-		{ WHIT.." 9) "..getBossName("Doctor Theolen Krastinov") }, -- 2802
-		{ WHIT.."10) "..getBossName("Lorekeeper Polkelt") }, -- 2808
-		{ WHIT.."11) "..getBossName("The Ravenian") }, -- 2812
-		{ WHIT.."12) "..getBossName("Lord Alexei Barov") }, -- 2807
+		{ WHIT..INDENT..getCreatureName("Kormok", 16118)..L_PAREN..SUMMON..R_PAREN }, -- 3055
+		{ WHIT.." 8) "..getCreatureName("Instructor Malicia", 10505) }, -- 2803
+		{ WHIT.." 9) "..getCreatureName("Doctor Theolen Krastinov", 11261) }, -- 2802
+		{ WHIT.."10) "..getCreatureName("Lorekeeper Polkelt", 10901) }, -- 2808
+		{ WHIT.."11) "..getCreatureName("The Ravenian", 10507) }, -- 2812
+		{ WHIT.."12) "..getCreatureName("Lord Alexei Barov", 10504) }, -- 2807
 		{ WHIT..INDENT..L["The Deed to Caer Darrow"] },
-		{ WHIT.."13) "..getBossName("Lady Illucia Barov") }, -- 2806
-		{ WHIT.."14) "..getBossName("Darkmaster Gandling") }, -- 2801
+		{ WHIT.."13) "..getCreatureName("Lady Illucia Barov", 10502) }, -- 2806
+		{ WHIT.."14) "..getCreatureName("Darkmaster Gandling", 1853) }, -- 2801
 		{ GREN.." 1') "..L["Torch Lever"] },
 		{ GREN.." 2') "..L["Secret Chest"] },
 		{ GREN.." 3') "..L["Alchemy Lab"] },
-		-- Missing encounter: Kirtonos, 2805
-		-- Missing encounter: Ras Frostwhisperer, 2810
 	},
 	CL_ShadowfangKeep = {
 		ZoneName = { BZ["Shadowfang Keep"] },
@@ -594,18 +593,18 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B-C) "..L["Walkway"] },
-		{ BLUE..INDENT..getBossName("Deathsworn Captain")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 1) "..getBossName("Deathstalker Adamant") },
-		{ WHIT..INDENT..getBossName("Sorcerer Ashcrombe") },
-		{ WHIT..INDENT..getBossName("Rethilgore")..L_PAREN..RANDOM..COMMA..ALC["Summon"]..R_PAREN }, -- 2748
-		{ WHIT.." 2) "..getBossName("Razorclaw the Butcher")..L_PAREN..RANDOM..COMMA..ALC["Summon"]..R_PAREN }, -- 2749
-		{ WHIT.." 3) "..getBossName("Baron Silverlaine", 97), 97 }, -- 2750
-		{ WHIT.." 4) "..getBossName("Commander Springvale", 98), 98 }, -- 2751
-		{ WHIT.." 5) "..getBossName("Odo the Blindwatcher")..L_PAREN..RANDOM..COMMA..ALC["Summon"]..R_PAREN }, -- 2752
-		{ WHIT.." 6) "..getBossName("Fenrus the Devourer") }, -- 2753
-		{ WHIT.." 7) "..getBossName("Wolf Master Nandos")..L_PAREN..RANDOM..COMMA..ALC["Summon"]..R_PAREN }, -- 2754
-		{ WHIT.." 8) "..getBossName("Archmage Arugal") }, -- 2755
-		{ WHIT.." 9) "..getBossName("Fel Steed") },
+		{ BLUE..INDENT..getCreatureName("Deathsworn Captain", 3872)..L_PAREN..RARE..R_PAREN },
+		{ WHIT.." 1) "..getCreatureName("Deathstalker Adamant", 3849) },
+		{ WHIT..INDENT..getCreatureName("Sorcerer Ashcrombe", 3850) },
+		{ WHIT..INDENT..getCreatureName("Rethilgore", 3914)..L_PAREN..RANDOM..COMMA..SUMMON..R_PAREN }, -- 2748
+		{ WHIT.." 2) "..getCreatureName("Razorclaw the Butcher", 3886)..L_PAREN..RANDOM..COMMA..SUMMON..R_PAREN }, -- 2749
+		{ WHIT.." 3) "..getCreatureName("Baron Silverlaine", 3887), 3887 }, -- 2750
+		{ WHIT.." 4) "..getCreatureName("Commander Springvale", 4278), 4278 }, -- 2751
+		{ WHIT.." 5) "..getCreatureName("Odo the Blindwatcher", 4279)..L_PAREN..RANDOM..COMMA..SUMMON..R_PAREN }, -- 2752
+		{ WHIT.." 6) "..getCreatureName("Fenrus the Devourer", 4274) }, -- 2753
+		{ WHIT.." 7) "..getCreatureName("Wolf Master Nandos", 3927)..L_PAREN..RANDOM..COMMA..SUMMON..R_PAREN }, -- 2754
+		{ WHIT.." 8) "..getCreatureName("Archmage Arugal", 4275) }, -- 2755
+		{ WHIT.." 9) "..getCreatureName("Fel Steed", 3864) },
 		{ WHIT..INDENT..L["Jordan's Hammer"] },
 	},
 	CL_Stratholme = {
@@ -617,38 +616,38 @@ db.AtlasMaps = {
 		LevelRange = "48-58",
 		PlayerLimit = { 5 },
 		Module = "Atlas_ClassicWoW",
-		{ ORNG..ALC["Key"]..COLON..L["Various Postbox Keys"]..L_PAREN..getBossName("Postmaster Malown")..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..L["Various Postbox Keys"]..L_PAREN..getCreatureName("Postmaster Malown", 11143)..R_PAREN },
 		{ BLUE.." A) "..ENTRANCE..L_PAREN..ALC["Front"]..R_PAREN },
 		{ BLUE.." B) "..ENTRANCE..L_PAREN..ALC["Side"]..R_PAREN },
-		{ WHIT.." 1) "..getBossName("Skul")..L_PAREN..RARE..R_PAREN }, -- 2799
-		{ WHIT..INDENT..L["Stratholme Courier"], 10002 },
+		{ WHIT.." 1) "..getCreatureName("Skul", 10393)..L_PAREN..RARE..R_PAREN }, -- 2799
+		{ WHIT..INDENT..getCreatureName("Stratholme Courier", 11082), 10002 },
 		{ WHIT..INDENT..L["Fras Siabi"] },
-		{ WHIT.." 2) "..getBossName("Atiesh")..L_PAREN..ALC["Summon"]..R_PAREN },
-		{ WHIT.." 3) "..getBossName("Hearthsinger Forresten", 443)..L_PAREN..VARIES..R_PAREN, 10003, 443 }, -- 473
-		{ WHIT.." 4) "..getBossName("The Unforgiven", 450), 450 }, -- 472
+		{ WHIT.." 2) "..getCreatureName("Atiesh", 16387)..L_PAREN..SUMMON..R_PAREN },
+		{ WHIT.." 3) "..getCreatureName("Hearthsinger Forresten", 10558)..L_PAREN..VARIES..R_PAREN, 10558 , 443 }, -- 473
+		{ WHIT.." 4) "..getCreatureName("The Unforgiven", 10516), 10516 }, -- 472
 		{ WHIT.." 5) "..L["Elder Farwhisper"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10007 },
-		{ WHIT.." 6) "..getBossName("Timmy the Cruel", 445), 445 }, -- 474
-		{ WHIT.." 7) "..getBossName("Malor the Zealous") }, -- 476
+		{ WHIT.." 6) "..getCreatureName("Timmy the Cruel", 10808), 10808 }, -- 474
+		{ WHIT.." 7) "..getCreatureName("Malor the Zealous", 11032), 11032 }, -- 476
 		{ WHIT..INDENT..L["Medallion of Faith"] },
-		{ WHIT.." 8) "..getBossName("Crimson Hammersmith")..L_PAREN..ALC["Summon"]..R_PAREN }, -- 2796
+		{ WHIT.." 8) "..getCreatureName("Crimson Hammersmith", 11120)..L_PAREN..SUMMON..R_PAREN }, -- 2796
 		{ WHIT..INDENT..ALC["Blacksmithing Plans"] },
-		{ WHIT.." 9) "..getBossName("Cannon Master Willey") }, -- 475
-		{ WHIT.."10) "..getBossName("Archivist Galford") }, -- 477
-		{ WHIT.."11) "..getBossName("Grand Crusader Dathrohan") },
-		{ WHIT..INDENT..getBossName("Balnazzar", 449), 449 }, -- 478
-		{ WHIT..INDENT..getBossName("Sothos")..L_PAREN..ALC["Summon"]..R_PAREN },
-		{ WHIT..INDENT..getBossName("Jarien")..L_PAREN..ALC["Summon"]..R_PAREN },
-		{ WHIT.."12) "..getBossName("Magistrate Barthilas", 454)..L_PAREN..VARIES..R_PAREN, 454 }, -- 482
-		{ WHIT.."13) "..getBossName("Aurius", 10917) },
-		{ WHIT.."14) "..getBossName("Stonespine")..L_PAREN..RARE..R_PAREN }, -- 2800
-		{ WHIT.."15) "..getBossName("Baroness Anastari", 451), 451 }, -- 479
-		{ WHIT..INDENT..getBossName("Black Guard Swordsmith")..L_PAREN..ALC["Summon"]..R_PAREN, 10003 }, -- 2795
+		{ WHIT.." 9) "..getCreatureName("Cannon Master Willey", 10997) }, -- 475
+		{ WHIT.."10) "..getCreatureName("Archivist Galford", 10811) }, -- 477
+		{ WHIT.."11) "..getCreatureName("Grand Crusader Dathrohan", 10812) },
+		{ WHIT..INDENT..getCreatureName("Balnazzar", 10813), 10813 }, -- 478
+		{ WHIT..INDENT..getCreatureName("Sothos", 16102)..L_PAREN..SUMMON..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Jarien", 16101)..L_PAREN..SUMMON..R_PAREN },
+		{ WHIT.."12) "..getCreatureName("Magistrate Barthilas", 10435)..L_PAREN..VARIES..R_PAREN, 10435 }, -- 482
+		{ WHIT.."13) "..getCreatureName("Aurius", 10917) },
+		{ WHIT.."14) "..getCreatureName("Stonespine", 10809)..L_PAREN..RARE..R_PAREN }, -- 2800
+		{ WHIT.."15) "..getCreatureName("Baroness Anastari", 10436), 10436 }, -- 479
+		{ WHIT..INDENT..getCreatureName("Black Guard Swordsmith", 11121)..L_PAREN..SUMMON..R_PAREN }, -- 2795
 		{ WHIT..INDENT..ALC["Blacksmithing Plans"] },
-		{ WHIT.."16) "..getBossName("Nerub'enkan", 452), 452 }, -- 480
-		{ WHIT.."17) "..getBossName("Maleki the Pallid", 453), 453 }, -- 481
-		{ WHIT.."18) "..getBossName("Ramstein the Gorger", 455), 455 }, -- 483
-		{ WHIT.."19) "..getBossName("Baron Rivendare") }, -- 484
-		{ WHIT..INDENT..L["Ysida Harmon"] },
+		{ WHIT.."16) "..getCreatureName("Nerub'enkan", 10437), 10437 }, -- 480
+		{ WHIT.."17) "..getCreatureName("Maleki the Pallid", 10438), 10438 }, -- 481
+		{ WHIT.."18) "..getCreatureName("Ramstein the Gorger", 10439), 10439 }, -- 483
+		{ WHIT.."19) "..getCreatureName("Baron Rivendare", 10440) }, -- 484
+		{ WHIT..INDENT..getCreatureName("Ysida Harmon", 16031) },
 		{ GREN.." 1') "..L["Crusaders' Square Postbox"] },
 		{ GREN.." 2') "..L["Market Row Postbox"] },
 		{ GREN.." 3') "..L["Festival Lane Postbox"] },
@@ -670,9 +669,9 @@ db.AtlasMaps = {
 		NextMap = "CL_TheDeadmines",
 		{ BLUE.."A) "..ENTRANCE },
 		{ BLUE.."B) "..BZ["The Deadmines"] },
-		{ WHIT.."1) "..getBossName("Marisa du'Paige")..L_PAREN..VARIES..R_PAREN },
-		{ WHIT.."2) "..getBossName("Brainwashed Noble")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.."3) "..getBossName("Foreman Thistlenettle") },
+		{ WHIT.."1) "..getCreatureName("Marisa du'Paige", 599)..L_PAREN..VARIES..R_PAREN },
+		{ WHIT.."2) "..getCreatureName("Brainwashed Noble", 596)..L_PAREN..RARE..R_PAREN },
+		{ WHIT.."3) "..getCreatureName("Foreman Thistlenettle", 626) },
 	},
 	CL_TheDeadmines = {
 		ZoneName = { BZ["The Deadmines"] },
@@ -685,16 +684,16 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE },
 		{ BLUE.." B) "..ALC["Exit"] },
-		{ WHIT.." 1) "..getBossName("Rhahk'Zor") }, --2741
-		{ WHIT.." 2) "..getBossName("Miner Johnson")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 3) "..getBossName("Sneed") }, --2742
-		{ WHIT..INDENT..L["Sneed's Shredder"] },
-		{ WHIT.." 4) "..getBossName("Gilnid") }, -- 2743
+		{ WHIT.." 1) "..getCreatureName("Rhahk'Zor", 644) }, --2741
+		{ WHIT.." 2) "..getCreatureName("Miner Johnson", 3586)..L_PAREN..RARE..R_PAREN },
+		{ WHIT.." 3) "..getCreatureName("Sneed", 643) }, --2742
+		{ WHIT..INDENT..getCreatureName("Sneed's Shredder", 642) },
+		{ WHIT.." 4) "..getCreatureName("Gilnid", 1763) }, -- 2743
 		{ WHIT.." 5) "..L["Defias Gunpowder"] },
-		{ WHIT.." 6) "..getBossName("Captain Greenskin") }, -- 2744
-		{ WHIT..INDENT..getBossName("Mr. Smite") }, -- 2745
-		{ WHIT..INDENT..getBossName("Cookie") }, -- 2746
-		{ WHIT..INDENT..getBossName("Edwin VanCleef") }, --2747
+		{ WHIT.." 6) "..getCreatureName("Captain Greenskin", 647) }, -- 2744
+		{ WHIT..INDENT..getCreatureName("Mr. Smite", 646) }, -- 2745
+		{ WHIT..INDENT..getCreatureName("Cookie", 645) }, -- 2746
+		{ WHIT..INDENT..getCreatureName("Edwin VanCleef", 639) }, --2747
 	},
 	CF_TheStockade = {
 		ZoneName = { BZ["Stormwind Stockades"] },
@@ -706,12 +705,12 @@ db.AtlasMaps = {
 		WorldMapID = 225,
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Targorr the Dread")..L_PAREN..VARIES..R_PAREN, 10002 }, -- 2756
-		{ WHIT.." 2) "..getBossName("Kam Deepfury"), 10003 }, -- 2757
-		{ WHIT.." 3) "..getBossName("Hamhock"), 10004 }, -- 2758
-		{ WHIT.." 4) "..getBossName("Bazil Thredd"), 10005 }, -- 2760
-		{ WHIT.." 5) "..getBossName("Dextren Ward"), 10006 }, -- 2759
-		{ WHIT.." 6) "..getBossName("Bruegal Ironknuckle")..L_PAREN..RARE..R_PAREN, 10007 },
+		{ WHIT.." 1) "..getCreatureName("Targorr the Dread", 1696)..L_PAREN..VARIES..R_PAREN, 10002 }, -- 2756
+		{ WHIT.." 2) "..getCreatureName("Kam Deepfury", 1666), 10003 }, -- 2757
+		{ WHIT.." 3) "..getCreatureName("Hamhock", 1717), 10004 }, -- 2758
+		{ WHIT.." 4) "..getCreatureName("Bazil Thredd", 1716), 10005 }, -- 2760
+		{ WHIT.." 5) "..getCreatureName("Dextren Ward", 1663), 10006 }, -- 2759
+		{ WHIT.." 6) "..getCreatureName("Bruegal Ironknuckle", 1720)..L_PAREN..RARE..R_PAREN, 10007 },
 	},
 	CL_TheSunkenTempleEnt = {
 		ZoneName = { BZ["Sunken Temple"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -725,10 +724,10 @@ db.AtlasMaps = {
 		NextMap = "CL_TheSunkenTemple",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ GREN..INDENT..ALC["Meeting Stone"] },
-		{ GREN..INDENT..L["Jade"]..L_PAREN..RARE..R_PAREN },
+		{ GREN..INDENT..getCreatureName("Jade", 1063)..L_PAREN..RARE..R_PAREN },
 		{ BLUE.." B) "..BZ["Sunken Temple"], 10002 },
-		{ WHIT.." 1) "..L["Kazkaz the Unholy"]..L_PAREN..UPPER..R_PAREN, 10003 },
-		{ WHIT.." 2) "..L["Zekkis"]..L_PAREN..RARE..COMMA..ALC["Lower"]..R_PAREN, 10004 },
+		{ WHIT.." 1) "..getCreatureName("Kazkaz the Unholy", 5401)..L_PAREN..UPPER..R_PAREN, 10003 },
+		{ WHIT.." 2) "..getCreatureName("Zekkis", 5400)..L_PAREN..RARE..COMMA..ALC["Lower"]..R_PAREN, 10004 },
 	},
 	CL_TheSunkenTemple = {
 		ZoneName = { BZ["Sunken Temple"] },
@@ -744,22 +743,19 @@ db.AtlasMaps = {
 		{ BLUE.." A) "..ENTRANCE },
 		{ BLUE.." B) "..ALC["Stairs"] },
 		{ BLUE.." C) "..L["Troll Minibosses"]..L_PAREN..UPPER..R_PAREN },
-		{ WHIT.." 1) "..getBossName("Altar of Hakkar") },
-		{ WHIT..INDENT..L["Atal'alarion"] }, -- 2952
-		-- We are missing the following dungeon encounters:
-		--	 Festering Rotslime, encounter id is 2953
-		--	 Atal'ai Defenders, encounter id is 2954
+		{ WHIT.." 1) "..L["Altar of Hakkar"] },
+		{ WHIT..INDENT..getCreatureName("Atal'alarion", 8580) }, -- 2952
 		{ WHIT.." 2) "..getCreatureName("Dreamscythe", 5721), 2955 }, -- 2955
 		{ WHIT..INDENT..getCreatureName("Weaver", 5720) }, -- 2955
-		{ WHIT.." 3) "..getBossName("Avatar of Hakkar", 457), 457 }, -- 2956
-		{ WHIT.." 4) "..getBossName("Jammal'an the Prophet", 458), 458 }, -- 2957
-		{ WHIT..INDENT..getBossName("Ogom the Wretched") },
+		{ WHIT.." 3) "..getCreatureName("Avatar of Hakkar", 8443), 8443 }, -- 2956
+		{ WHIT.." 4) "..getCreatureName("Jammal'an the Prophet", 5710), 5710 }, -- 2957
+		{ WHIT..INDENT..getCreatureName("Ogom the Wretched", 5711) },
 		{ WHIT.." 5) "..getCreatureName("Morphaz", 5719)..L_PAREN..WANDERS..R_PAREN, 459 }, -- 2958
 		{ WHIT..INDENT..getCreatureName("Hazzas", 5722) }, -- 2958
-		{ WHIT.." 6) "..getBossName("Shade of Eranikus", 463), 463 }, -- 2959
+		{ WHIT.." 6) "..getCreatureName("Shade of Eranikus", 5709), 5709 }, -- 2959
 		{ WHIT..INDENT..L["Essence Font"] },
-		{ WHIT.." 7) "..getBossName("Spawn of Hakkar")..L_PAREN..RARE..R_PAREN },
-		{ WHIT.." 8) "..L["Elder Starsong"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10003 },
+		{ WHIT.." 7) "..getCreatureName("Spawn of Hakkar", 5708)..L_PAREN..RARE..R_PAREN },
+		{ WHIT.." 8) "..getCreatureName("Elder Starsong", 15593)..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10003 },
 		{ GREN.."1'-6') "..L["Statue Activation Order"] },
 	},
 	CL_UldamanEnt = {
@@ -774,12 +770,12 @@ db.AtlasMaps = {
 		NextMap = "CF_Uldaman",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B) "..BZ["Uldaman"], 10002 },
-		{ WHIT.." 1) "..getBossName("Hammertoe Grez", 2909), 10003 },
-		{ WHIT.." 2) "..getBossName("Magregan Deepshadow", 2932)..L_PAREN..WANDERS..R_PAREN, 10004 },
+		{ WHIT.." 1) "..getCreatureName("Hammertoe Grez", 2909), 10003 },
+		{ WHIT.." 2) "..getCreatureName("Magregan Deepshadow", 2932)..L_PAREN..WANDERS..R_PAREN, 10004 },
 		{ WHIT.." 3) "..L["Tablet of Ryun'Eh"], 10005 },
 		{ WHIT.." 4) "..L["Krom Stoutarm's Chest"], 10006 },
 		{ WHIT.." 5) "..L["Garrett Family Chest"], 10007 },
-		{ GREN.." 1') "..getBossName("Digmaster Shovelphlange", 7057)..L_PAREN..RARE..R_PAREN, 10008 },
+		{ GREN.." 1') "..getCreatureName("Digmaster Shovelphlange", 7057)..L_PAREN..RARE..R_PAREN, 10008 },
 	},
 	CF_Uldaman = {
 		ZoneName = { BZ["Uldaman"] },
@@ -793,22 +789,22 @@ db.AtlasMaps = {
 		PrevMap = "CL_UldamanEnt",
 		{ BLUE.." A) "..ENTRANCE..L_PAREN..ALC["Front"]..R_PAREN, 10001 },
 		{ BLUE.." B) "..ENTRANCE..L_PAREN..ALC["Back"]..R_PAREN, 10002 },
-		{ WHIT.." 1) "..getBossName("Baelog", 468, 1), 10003 },
-		{ WHIT..INDENT..getBossName("Eric \"The Swift\"", 468, 2), 468 },
-		{ WHIT..INDENT..getBossName("Olaf", 468, 3), 468 },
+		{ WHIT.." 1) "..getCreatureName("Baelog", 6906), 10003 },
+		{ WHIT..INDENT..getCreatureName("Eric \"The Swift\"", 6907) },
+		{ WHIT..INDENT..getCreatureName("Olaf", 6908) },
 		{ WHIT..INDENT..L["Baelog's Chest"] },
 		{ WHIT..INDENT..L["Conspicuous Urn"] },
 		{ WHIT.." 2) "..L["Remains of a Paladin"], 10004 },
-		{ WHIT.." 3) "..getBossName("Revelosh", 467), 10005 }, -- 547
-		{ WHIT.." 4) "..getBossName("Ironaya", 469), 10006 },
-		{ WHIT.." 5) "..getBossName("Obsidian Sentinel", 748), 10007 },
-		{ WHIT.." 6) "..getBossName("Annora <Master Enchanter>"), 10008 },
-		{ WHIT.." 7) "..getBossName("Ancient Stone Keeper", 470), 10009 },
-		{ WHIT.." 8) "..getBossName("Galgann Firehammer", 471), 10010 },
+		{ WHIT.." 3) "..getCreatureName("Revelosh", 6910), 10005 }, -- 547
+		{ WHIT.." 4) "..getCreatureName("Ironaya", 7228), 10006 },
+		{ WHIT.." 5) "..getCreatureName("Obsidian Sentinel", 7023), 10007 },
+		{ WHIT.." 6) "..getCreatureName("Annora <Master Enchanter>", 11073), 10008 },
+		{ WHIT.." 7) "..getCreatureName("Ancient Stone Keeper", 7206), 10009 },
+		{ WHIT.." 8) "..getCreatureName("Galgann Firehammer", 7291), 10010 },
 		{ WHIT..INDENT..L["Tablet of Will"] },
 		{ WHIT..INDENT..L["Shadowforge Cache"] },
-		{ WHIT.." 9) "..getBossName("Grimlok", 472), 10011 },
-		{ WHIT.."10) "..getBossName("Archaedas", 473), 10012 },
+		{ WHIT.." 9) "..getCreatureName("Grimlok", 4854), 10011 },
+		{ WHIT.."10) "..getCreatureName("Archaedas", 2748), 10012 },
 		{ WHIT.."11) "..L["The Discs of Norgannon"], 10013 },
 		{ WHIT..INDENT..L["Ancient Treasure"] },
 
@@ -838,25 +834,25 @@ db.AtlasMaps = {
 		PlayerLimit = { 20 },
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("High Priestess Jeklik")..L_PAREN..L["Bat"]..R_PAREN, 10002 }, -- 785
-		{ WHIT.." 2) "..getBossName("High Priest Venoxis")..L_PAREN..L["Snake"]..R_PAREN, 10003 }, -- 784
-		{ WHIT.." 3) "..getBossName("Zanza the Restless"), 10004 },
-		{ WHIT.." 4) "..getBossName("High Priestess Mar'li")..L_PAREN..L["Spider"]..R_PAREN }, -- 786
-		{ WHIT.." 5) "..getBossName("Bloodlord Mandokir")..L_PAREN..L["Raptor"]..", "..L["Optional"]..R_PAREN, 10006 }, --787
-		{ WHIT..INDENT..getBossName("Ohgan") },
-		{ WHIT.." 6) "..getBossName("Edge of Madness")..L_PAREN..ALC["Optional"]..R_PAREN, 100007 }, -- 788
-		{ WHIT..INDENT..getBossName("Gri'lek")..L_PAREN..RANDOM..R_PAREN },
-		{ WHIT..INDENT..getBossName("Hazza'rah")..L_PAREN..RANDOM..R_PAREN },
-		{ WHIT..INDENT..getBossName("Renataki")..L_PAREN..RANDOM..R_PAREN },
-		{ WHIT..INDENT..getBossName("Wushoolay")..L_PAREN..RANDOM..R_PAREN },
-		{ WHIT.." 7) "..getBossName("Gahz'ranka")..L_PAREN..ALC["Optional"]..", "..ALC["Summon"]..R_PAREN, 10008 }, -- 790
-		{ WHIT.." 8) "..getBossName("High Priest Thekal")..L_PAREN..L["Tiger"]..R_PAREN, 10009 }, -- 789
-		{ WHIT..INDENT..getBossName("Zealot Zath") },
-		{ WHIT..INDENT..getBossName("Zealot Lor'Khan") },
-		{ WHIT.." 9) "..getBossName("High Priestess Arlokk")..L_PAREN..L["Panther"]..R_PAREN, 10010 }, -- 791
-		{ WHIT.."10) "..getBossName("Jin'do the Hexxer")..L_PAREN..L["Undead"]..", "..ALC["Optional"]..R_PAREN, 10011 }, -- 792
-		{ WHIT.."11) "..getBossName("Hakkar"), 10012 }, -- 793
-		{ GREN.." 1') "..getBossName("Muddy Churning Waters"), 10013 },
+		{ WHIT.." 1) "..getCreatureName("High Priestess Jeklik", 14517)..L_PAREN..L["Bat"]..R_PAREN, 10002 }, -- 785
+		{ WHIT.." 2) "..getCreatureName("High Priest Venoxis", 14507)..L_PAREN..L["Snake"]..R_PAREN, 10003 }, -- 784
+		{ WHIT.." 3) "..getCreatureName("Zanza the Restless", 15042), 10004 },
+		{ WHIT.." 4) "..getCreatureName("High Priestess Mar'li", 14510)..L_PAREN..L["Spider"]..R_PAREN }, -- 786
+		{ WHIT.." 5) "..getCreatureName("Bloodlord Mandokir", 11382)..L_PAREN..L["Raptor"]..COMMA..OPTIONAL..R_PAREN, 10006 }, --787
+		{ WHIT..INDENT..getCreatureName("Ohgan", 14988) },
+		{ WHIT.." 6) "..L["Edge of Madness"]..L_PAREN..OPTIONAL..R_PAREN, 100007 }, -- 788
+		{ WHIT..INDENT..getCreatureName("Gri'lek", 15082)..L_PAREN..RANDOM..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Hazza'rah", 15083)..L_PAREN..RANDOM..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Renataki", 15084)..L_PAREN..RANDOM..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Wushoolay", 15085)..L_PAREN..RANDOM..R_PAREN },
+		{ WHIT.." 7) "..getCreatureName("Gahz'ranka", 15114)..L_PAREN..ALC["Optional"]..COMMA..SUMMON..R_PAREN, 10008 }, -- 790
+		{ WHIT.." 8) "..getCreatureName("High Priest Thekal", 14509)..L_PAREN..L["Tiger"]..R_PAREN, 10009 }, -- 789
+		{ WHIT..INDENT..getCreatureName("Zealot Zath", 11348) },
+		{ WHIT..INDENT..getCreatureName("Zealot Lor'Khan", 11347) },
+		{ WHIT.." 9) "..getCreatureName("High Priestess Arlokk", 14515)..L_PAREN..L["Panther"]..R_PAREN, 10010 }, -- 791
+		{ WHIT.."10) "..getCreatureName("Jin'do the Hexxer", 11380)..L_PAREN..L["Undead"]..COMMA..OPTIONAL..R_PAREN, 10011 }, -- 792
+		{ WHIT.."11) "..getCreatureName("Hakkar", 14834), 10012 }, -- 793
+		{ GREN.." 1') "..L["Muddy Churning Waters"], 10013 },
 	},
 	--[[ Naxxramas
 	CL_Naxxramas = {
@@ -938,12 +934,12 @@ db.AtlasMaps = {
 		PrevMap = "CL_BlackfathomDeepsEnt",
 		NextMap = "CL_BlackfathomDeepsB",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Ghamoo-ra"), 10002 }, -- 2761
+		{ WHIT.." 1) "..getCreatureName("Ghamoo-ra", 4887), 10002 }, -- 2761
 		{ WHIT.." 2) "..L["Lorgalis Manuscript"], 10003 },
-		{ WHIT.." 3) "..getBossName("Lady Sarevess"), 10004 }, -- 2762
+		{ WHIT.." 3) "..getCreatureName("Lady Sarevess", 4831), 10004 }, -- 2762
 		{ WHIT.." 4) "..L["Argent Guard Thaelrid"], 10005 },
-		{ WHIT.." 5) "..getBossName("Gelihast"), 10006 }, -- 2763
-		{ WHIT.." 6) "..getBossName("Lorgus Jett")..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
+		{ WHIT.." 5) "..getCreatureName("Gelihast", 6243), 10006 }, -- 2763
+		{ WHIT.." 6) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
 	},
 	CL_BlackfathomDeepsB = {
 		ZoneName = { BZ["Blackfathom Deeps"]..ALC["MapB"] },
@@ -956,11 +952,11 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		PrevMap = "CL_BlackfathomDeepsA",
 		NextMap = "CL_BlackfathomDeepsC",
-		{ WHIT.." 6) "..getBossName("Lorgus Jett")..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
-		{ WHIT.." 7) "..getBossName("Baron Aquanis")..L_PAREN..ALC["Summon"]..R_PAREN },
+		{ WHIT.." 6) "..getCreatureName("Lorgus Jett", 12902)..L_PAREN..VARIES..R_PAREN, 10007 }, -- 2764
+		{ WHIT.." 7) "..getCreatureName("Baron Aquanis", 12876)..L_PAREN..SUMMON..R_PAREN },
 		{ WHIT..INDENT..L["Fathom Core"] },
-		{ WHIT.." 8) "..getBossName("Twilight Lord Kelris"), 10009 }, -- 2766
-		{ WHIT.."10) "..getBossName("Aku'mai"), 10010 }, -- 2767
+		{ WHIT.." 8) "..getCreatureName("Twilight Lord Kelris", 4832), 10009 }, -- 2766
+		{ WHIT.."10) "..getCreatureName("Aku'mai", 4829), 10010 }, -- 2767
 	},
 	CL_BlackfathomDeepsC = {
 		ZoneName = { BZ["Blackfathom Deeps"]..ALC["MapC"] },
@@ -972,7 +968,7 @@ db.AtlasMaps = {
 		WorldMapID = 48,
 		Module = "Atlas_ClassicWoW",
 		PrevMap = "CL_BlackfathomDeepsB",
-		{ WHIT.." 9) "..getBossName("Old Serra'kis"), 10011 }, -- 2765
+		{ WHIT.." 9) "..getCreatureName("Old Serra'kis", 4830), 10011 }, -- 2765
 	},
 	CL_DireMaulEnt = {
 		ZoneName = { BZ["Dire Maul"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -990,7 +986,7 @@ db.AtlasMaps = {
 		{ BLUE.." D) "..BZ["Dire Maul"]..L_PAREN..ALC["West"]..R_PAREN, 10004 },
 		{ GREN.." 1') "..L["Dire Pool"], 10005 },
 		{ GREN.." 2') "..L["Dire Maul Arena"], 10006 },
-		{ GREN..INDENT..L["Elder Mistwalker"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN },
+		{ GREN..INDENT..getCreatureName("Elder Mistwalker", 15587)..L_PAREN..ALC["Lunar Festival"]..R_PAREN },
 	},
 	CL_DireMaulEast = {
 		ZoneName = { BZ["Dire Maul"]..L_PAREN..ALC["East"]..R_PAREN },
@@ -1006,48 +1002,15 @@ db.AtlasMaps = {
 		NextMap = "CL_DireMaulNorth",
 		{ BLUE.." A-C) "..ENTRANCE },
 		{ BLUE.." D) "..ALC["Exit"] },
-		{ WHIT.." 1) "..getBossName("Pusillin")..L_PAREN..L["Chase Begins"]..R_PAREN }, -- 2792
-		{ WHIT.." 2) "..getBossName("Pusillin")..L_PAREN..L["Chase Ends"]..R_PAREN }, -- 2792
-		{ WHIT.." 3) "..getBossName("Zevrim Thornhoof", 402)..L_PAREN..UPPER..R_PAREN, 402 }, -- 343
-		{ WHIT..INDENT..getBossName("Hydrospawn", 403), 403 }, -- 344
-		{ WHIT..INDENT..getBossName("Lethtendris", 404), 404 }, -- 345
-		{ WHIT..INDENT..getBossName("Pimgib") },
-		{ WHIT.." 4) "..L["Old Ironbark"]..SLASH..L["Ironbark the Redeemed"] },
-		{ WHIT.." 5) "..getBossName("Alzzin the Wildshaper", 405), 405 }, -- 346
-		{ WHIT..INDENT..getBossName("Isalien")..L_PAREN..ALC["Summon"]..R_PAREN },
-	},
-	CL_DireMaulWest = {
-		ZoneName = { BZ["Dire Maul"]..L_PAREN..ALC["West"]..R_PAREN },
-		Location = { BZ["Feralas"] },
-		DungeonID = 35,
-		LevelRange = "44-54",
-		PlayerLimit = { 5 },
-		Acronym = L["DM"],
-		WorldMapID = 429,
-		DungeonLevel = 4,
-		Module = "Atlas_ClassicWoW",
-		PrevMap = "CL_DireMaulNorth",
-		{ ORNG..ALC["Key"]..COLON..getItemTitlebyID("J'eevee's Jar", 18663)..L_PAREN..getBossName("Lord Hel'nurath")..R_PAREN }, -- 2793
-		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ BLUE.." B) "..L["Pylons"], 10002 },
-		{ WHIT.." 1) "..L["Shen'dralar Ancient"], 10006 },
-		{ WHIT.." 2) "..getBossName("Tendris Warpwood", 406), 406 }, -- 350
-		{ WHIT..INDENT..L["Ancient Equine Spirit"], 10005 },
-		{ WHIT.." 3) "..getBossName("Illyanna Ravenoak", 407), 407 }, -- 347
-		{ WHIT..INDENT..L["Ferra"] },
-		{ WHIT.." 4) "..getBossName("Magister Kalendris", 408), 408 }, -- 348
-		{ WHIT.." 5) "..getBossName("Tsu'zee")..L_PAREN..RARE..R_PAREN, 10008 }, -- 2794
-		{ WHIT.." 6) "..getBossName("Immol'thar", 409), 409 }, -- 349
-		{ WHIT..INDENT..getBossName("Lord Hel'nurath")..L_PAREN..ALC["Summon"]..R_PAREN }, -- 2793
-		{ WHIT.." 7) "..getBossName("Prince Tortheldrin", 410), 410 }, -- 361
-		{ GREN.." 1') "..L["Library"] },
-		{ GREN..INDENT..L["Falrin Treeshaper"] },
-		{ GREN..INDENT..L["Lorekeeper Lydros"] },
-		{ GREN..INDENT..L["Lorekeeper Javon"] },
-		{ GREN..INDENT..L["Lorekeeper Kildrath"] },
-		{ GREN..INDENT..L["Lorekeeper Mykos"] },
-		{ GREN..INDENT..L["Shen'dralar Provisioner"] },
-		{ GREN..INDENT..L["Skeletal Remains of Kariel Winthalus"] },
+		{ WHIT.." 1) "..getCreatureName("Pusillin", 14354)..L_PAREN..L["Chase Begins"]..R_PAREN }, -- 2792
+		{ WHIT.." 2) "..getCreatureName("Pusillin", 14354)..L_PAREN..L["Chase Ends"]..R_PAREN }, -- 2792
+		{ WHIT.." 3) "..getCreatureName("Zevrim Thornhoof", 11490)..L_PAREN..UPPER..R_PAREN, 402 }, -- 343
+		{ WHIT..INDENT..getCreatureName("Hydrospawn", 13280), 403 }, -- 344
+		{ WHIT..INDENT..getCreatureName("Lethtendris", 14327), 404 }, -- 345
+		{ WHIT..INDENT..getCreatureName("Pimgib", 14349) },
+		{ WHIT.." 4) "..getCreatureName("Old Ironbark", 11491)..SLASH..getCreatureName("Ironbark the Redeemed", 14241) },
+		{ WHIT.." 5) "..getCreatureName("Alzzin the Wildshaper", 11492), 405 }, -- 346
+		{ WHIT..INDENT..getCreatureName("Isalien", 16097)..L_PAREN..SUMMON..R_PAREN },
 	},
 	CL_DireMaulNorth = {
 		ZoneName = { BZ["Dire Maul"]..L_PAREN..ALC["North"]..R_PAREN },
@@ -1062,14 +1025,47 @@ db.AtlasMaps = {
 		PrevMap = "CL_DireMaulEast",
 		NextMap = "CL_DireMaulWest",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Guard Mol'dar", 411), 411 }, -- 362
-		{ WHIT.." 2) "..getBossName("Stomper Kreeg", 412), 412 }, -- 363
-		{ WHIT.." 3) "..getBossName("Guard Fengus", 413), 413 }, -- 364
-		{ WHIT.." 4) "..L["Knot Thimblejack"] },
-		{ WHIT..INDENT..getBossName("Guard Slip'kik", 414), 414 }, -- 365
-		{ WHIT.." 5) "..getBossName("Captain Kromcrush", 415), 415 }, -- 366
-		{ WHIT.." 6) "..getBossName("King Gordok", 417), 417 }, -- 368
-		{ WHIT..INDENT..getBossName("Cho'Rush the Observer", 416), 416 }, -- 367
+		{ WHIT.." 1) "..getCreatureName("Guard Mol'dar", 14326), 411 }, -- 362
+		{ WHIT.." 2) "..getCreatureName("Stomper Kreeg", 14322), 412 }, -- 363
+		{ WHIT.." 3) "..getCreatureName("Guard Fengus", 14321), 413 }, -- 364
+		{ WHIT.." 4) "..getCreatureName("Knot Thimblejack", 14338) },
+		{ WHIT..INDENT..getCreatureName("Guard Slip'kik", 14323), 414 }, -- 365
+		{ WHIT.." 5) "..getCreatureName("Captain Kromcrush", 14325), 415 },	-- 366
+		{ WHIT.." 6) "..getCreatureName("King Gordok", 11501), 417 }, -- 368
+		{ WHIT..INDENT..getCreatureName("Cho'Rush the Observer", 14324), 416 }, -- 367
+	},
+	CL_DireMaulWest = {
+		ZoneName = { BZ["Dire Maul"]..L_PAREN..ALC["West"]..R_PAREN },
+		Location = { BZ["Feralas"] },
+		DungeonID = 35,
+		LevelRange = "44-54",
+		PlayerLimit = { 5 },
+		Acronym = L["DM"],
+		WorldMapID = 429,
+		DungeonLevel = 4,
+		Module = "Atlas_ClassicWoW",
+		PrevMap = "CL_DireMaulNorth",
+		{ ORNG..ALC["Key"]..COLON..getItemTitlebyID("J'eevee's Jar", 18663)..L_PAREN..getCreatureName("Lord Hel'nurath", 14506)..R_PAREN }, -- 2793
+		{ BLUE.." A) "..ENTRANCE, 10001 },
+		{ BLUE.." B) "..L["Pylons"], 10002 },
+		{ WHIT.." 1) "..L["Shen'dralar Ancient"], 10006 },
+		{ WHIT.." 2) "..getCreatureName("Tendris Warpwood", 11489), 406 }, -- 350
+		{ WHIT..INDENT..L["Ancient Equine Spirit"], 10005 },
+		{ WHIT.." 3) "..getCreatureName("Illyanna Ravenoak", 11488), 407 }, -- 347
+		{ WHIT..INDENT..L["Ferra"] },
+		{ WHIT.." 4) "..getCreatureName("Magister Kalendris", 11487), 408 }, -- 348
+		{ WHIT.." 5) "..getCreatureName("Tsu'zee", 11467)..L_PAREN..RARE..R_PAREN, 10008 }, -- 2794
+		{ WHIT.." 6) "..getCreatureName("Immol'thar", 11496), 409 }, -- 349
+		{ WHIT..INDENT..getCreatureName("Lord Hel'nurath", 14506)..L_PAREN..SUMMON..R_PAREN }, -- 2793
+		{ WHIT.." 7) "..getCreatureName("Prince Tortheldrin", 11486), 410 }, -- 361
+		{ GREN.." 1') "..L["Library"] },
+		{ GREN..INDENT..getCreatureName("Falrin Treeshaper", 16032) },
+		{ GREN..INDENT..getCreatureName("Lorekeeper Lydros", 14368) },
+		{ GREN..INDENT..getCreatureName("Lorekeeper Javon", 14381) },
+		{ GREN..INDENT..getCreatureName("Lorekeeper Kildrath", 14383) },
+		{ GREN..INDENT..getCreatureName("Lorekeeper Mykos", 14382) },
+		{ GREN..INDENT..getCreatureName("Shen'dralar Provisioner", 14371) },
+		{ GREN..INDENT..L["Skeletal Remains of Kariel Winthalus"] },
 	},
 	CL_MaraudonEnt = {
 		ZoneName = { BZ["Maraudon"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -1086,10 +1082,10 @@ db.AtlasMaps = {
 		{ BLUE.." B) "..BZ["Maraudon"]..L_PAREN..ALC["Purple"]..R_PAREN, 10002 },
 		{ BLUE.." C) "..BZ["Maraudon"]..L_PAREN..ALC["Orange"]..R_PAREN, 10003 },
 		{ BLUE.." D) "..BZ["Maraudon"]..L_PAREN..ALC["Portal"]..COMMA..ALC["Lower"]..R_PAREN, 10004 },
-		{ WHIT.."1) "..getBossName("Kolk <The First Kahn>"), 10005 },
-		{ WHIT.."2) "..getBossName("Gelk <The Second Kahn>"), 10006 },
-		{ WHIT.."3) "..getBossName("Magra <The Third Kahn>") },
-		{ WHIT.."4) "..getBossName("Cavindra"), 10008 },
+		{ WHIT.."1) "..getCreatureName("Kolk <The First Kahn>", 13742), 10005 };
+		{ WHIT.."2) "..getCreatureName("Gelk <The Second Kahn>", 13741), 10006 };
+		{ WHIT.."3) "..getCreatureName("Magra <The Third Kahn>", 13740) };
+		{ WHIT.."4) "..getCreatureName("Cavindra", 13697), 10008 };
 	},
 	CF_MaraudonA = {
 		ZoneName = { BZ["Maraudon"]..ALC["MapA"] },
@@ -1104,13 +1100,13 @@ db.AtlasMaps = {
 		NextMap = "CF_MaraudonB",
 		{ BLUE.." A) "..ENTRANCE..L_PAREN..ALC["Orange"]..R_PAREN, 10001 },
 		{ BLUE.." B) "..ENTRANCE..L_PAREN..ALC["Purple"]..R_PAREN, 10002 },
-		{ WHIT.." 1) "..L["Veng (The Fifth Khan)"], 10003 },
-		{ WHIT.." 2) "..getBossName("Noxxion", 423), 10004 }, -- 422
-		{ WHIT.." 3) "..getBossName("Razorlash", 424), 10005 }, -- 423
-		{ WHIT.." 4) "..L["Maraudos (The Fourth Khan)"], 10006 },
-		{ WHIT.." 5) "..getBossName("Lord Vyletongue", 427), 10007 }, -- 424
-		{ WHIT.." 6) "..getBossName("Meshlok the Harvester")..L_PAREN..RARE..COMMA..WANDERS..R_PAREN, 10008 },
-		{ WHIT.." 7) "..getBossName("Celebras the Cursed", 428), 10009 }, -- 425
+		{ WHIT.." 1) "..getCreatureName("Veng (The Fifth Khan)", 13738), 10003 },
+		{ WHIT.." 2) "..getCreatureName("Noxxion", 13282), 10004 }, -- 422
+		{ WHIT.." 3) "..getCreatureName("Razorlash", 12258), 10005 }, -- 423
+		{ WHIT.." 4) "..getCreatureName("Maraudos (The Fourth Khan)", 13739), 10006 },
+		{ WHIT.." 5) "..getCreatureName("Lord Vyletongue", 12236), 10007 }, -- 424
+		{ WHIT.." 6) "..getCreatureName("Meshlok the Harvester", 12237)..L_PAREN..RARE..COMMA..WANDERS..R_PAREN, 10008 },
+		{ WHIT.." 7) "..getCreatureName("Celebras the Cursed", 12225), 10009 }, -- 425
 	},
 	CF_MaraudonB = {
 		ZoneName = { BZ["Maraudon"]..ALC["MapB"] },
@@ -1123,11 +1119,11 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		PrevMap = "CF_MaraudonA",
 		{ BLUE.." C) "..ENTRANCE..L_PAREN..ALC["Portal"]..R_PAREN, 10001 },
-		{ WHIT.." 8) "..getBossName("Landslide", 429), 10002 }, -- 426
-		{ WHIT.." 9) "..getBossName("Tinkerer Gizlock", 425), 10003 }, -- 427
-		{ WHIT.."10) "..getBossName("Rotgrip", 430), 10004 }, -- 428
-		{ WHIT.."11) "..getBossName("Princess Theradras", 431), 10005 }, -- 429
-		{ WHIT.."12) "..L["Elder Splitrock"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10006 },
+		{ WHIT.." 8) "..getCreatureName("Landslide", 12203), 10011 }, -- 426
+		{ WHIT.." 9) "..getCreatureName("Tinkerer Gizlock", 13601), 10012 }, -- 427
+		{ WHIT.."10) "..getCreatureName("Rotgrip", 13596), 10013 }, -- 428
+		{ WHIT.."11) "..getCreatureName("Princess Theradras", 12201), 10014 }, -- 429
+		{ WHIT.."12) "..getCreatureName("Elder Splitrock", 15556)..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10015 },
 	},
 	CL_OnyxiasLair = {
 		ZoneName = { BZ["Onyxia's Lair"] },
@@ -1141,9 +1137,9 @@ db.AtlasMaps = {
 		{ ORNG..ALC["Attunement Required"] },
 		{ ORNG..ALC["Key"]..COLON..L["Drakefire Amulet"] },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Onyxian Warders"), 10002 },
-		{ WHIT.." 2) "..getBossName("Whelp Eggs"), 10003 },
-		{ WHIT.." 3) "..getBossName("Onyxia") }, -- 1084
+		{ WHIT.." 1) "..L["Onyxian Warders"], 10002 },
+		{ WHIT.." 2) "..L["Whelp Eggs"], 10003 },
+		{ WHIT.." 3) "..getCreatureName("Onyxia", 10184), 10184 }, -- 1084
 	},
 	--[[
 	CL_TheRuinsofAhnQiraj = {
@@ -1224,7 +1220,7 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ WHIT.." 1) "..getCreatureName("Oggleflint", 11517), 10002 }, -- 2732
-		{ WHIT.." 2) "..getCreatureName("Taragaman the Hungerer", 11517), 10003 }, -- 2733
+		{ WHIT.." 2) "..getCreatureName("Taragaman the Hungerer", 11520), 10003 }, -- 2733
 		{ WHIT.." 3) "..getCreatureName("Jergosh the Invoker", 11518), 10004 }, -- 2734
 		{ WHIT.." 4) "..getCreatureName("Bazzalan", 11519), 10005 }, -- 2735
 	},
@@ -1238,14 +1234,14 @@ db.AtlasMaps = {
 		WorldMapID = 129,
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Tuten'kash") }, -- 2780
-		{ WHIT.." 2) "..getBossName("Henry Stern") },
-		{ WHIT..INDENT..L["Belnistrasz"] },
-		{ WHIT.." 3) "..getBossName("Mordresh Fire Eye") }, -- 2782
-		{ WHIT.." 4) "..getBossName("Glutton") }, -- 2784
-		{ WHIT.." 5) "..getBossName("Ragglesnout")..L_PAREN..RARE..COMMA..VARIES..R_PAREN }, -- 2783
-		{ WHIT.." 6) "..getBossName("Amnennar the Coldbringer") }, -- 2785
-		{ WHIT.." 7) "..getBossName("Plaguemaw the Rotting") }, -- 2781
+		{ WHIT.." 1) "..getCreatureName("Tuten'kash", 7355), 10002 }, -- 2780
+		{ WHIT.." 2) "..getCreatureName("Henry Stern", 8696), 10003 },
+		{ WHIT..INDENT..getCreatureName("Belnistrasz", 8516) },
+		{ WHIT.." 3) "..getCreatureName("Mordresh Fire Eye", 7357), 10004 }, -- 2782
+		{ WHIT.." 4) "..getCreatureName("Glutton", 8567), 10005 }, -- 2784
+		{ WHIT.." 5) "..getCreatureName("Ragglesnout", 7354)..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10006 }, -- 2783
+		{ WHIT.." 6) "..getCreatureName("Amnennar the Coldbringer", 7358), 10007 }, -- 2785
+		{ WHIT.." 7) "..getCreatureName("Plaguemaw the Rotting", 7356), 10008 }, -- 2781
 	},
 	CF_RazorfenKraul = {
 		ZoneName = { BZ["Razorfen Kraul"] },
@@ -1257,16 +1253,16 @@ db.AtlasMaps = {
 		WorldMapID = 47,
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Roogug"), 10002 }, -- 2773
-		{ WHIT.." 2) "..getBossName("Aggem Thorncurse"), 10003 }, -- 2774
-		{ WHIT.." 3) "..getBossName("Death Speaker Jargba"), 10004 }, -- 2775
-		{ WHIT.." 4) "..getBossName("Overlord Ramtusk"), 10005 }, -- 2776
-		{ WHIT.." 5) "..getBossName("Agathelos the Raging"), 10006 }, -- 2777
-		{ WHIT.." 6) "..getBossName("Blind Hunter")..L_PAREN..RARE..R_PAREN, 10007 },
-		{ WHIT.." 7) "..getBossName("Charlga Razorflank"), 10008 }, -- 2778
-		{ WHIT.." 8) "..L["Willix the Importer"], 10009 },
-		{ WHIT..INDENT..L["Heralath Fallowbrook"] },
-		{ WHIT.." 9) "..getBossName("Earthcaller Halmgar")..L_PAREN..RARE..R_PAREN, 10010 },
+		{ WHIT.." 1) "..getCreatureName("Roogug", 6168), 10002 }, -- 2773
+		{ WHIT.." 2) "..getCreatureName("Aggem Thorncurse", 4424), 10003 }, -- 2774
+		{ WHIT.." 3) "..getCreatureName("Death Speaker Jargba", 4428), 10004 }, -- 2775
+		{ WHIT.." 4) "..getCreatureName("Overlord Ramtusk", 4420), 10005 }, -- 2776
+		{ WHIT.." 5) "..getCreatureName("Agathelos the Raging", 4422), 10006 }, -- 2777
+		{ WHIT.." 6) "..getCreatureName("Blind Hunter", 4425)..L_PAREN..RARE..R_PAREN, 10007 },
+		{ WHIT.." 7) "..getCreatureName("Charlga Razorflank", 4421), 10008 }, -- 2778
+		{ WHIT.." 8) "..getCreatureName("Willix the Importer", 4508), 10009 },
+		{ WHIT..INDENT..getCreatureName("Heralath Fallowbrook", 4510) },
+		{ WHIT.." 9) "..getCreatureName("Earthcaller Halmgar", 4842)..L_PAREN..RARE..R_PAREN, 10010 },
 	},
 	CF_WailingCavernsEnt = {
 		ZoneName = { BZ["Wailing Caverns"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -1280,9 +1276,9 @@ db.AtlasMaps = {
 		NextMap = "CF_WailingCaverns",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B) "..BZ["Wailing Caverns"], 10002 },
-		{ WHIT.." 1) "..getBossName("Mad Magglish")..L_PAREN..VARIES..R_PAREN, 10003 },
-		{ WHIT.." 2) "..getBossName("Trigore the Lasher")..L_PAREN..RARE..R_PAREN, 10004 },
-		{ WHIT.." 3) "..getBossName("Boahn")..L_PAREN..RARE..R_PAREN, 10005 },
+		{ WHIT.." 1) "..getCreatureName("Mad Magglish", 3655)..L_PAREN..VARIES..R_PAREN, 10003 },
+		{ WHIT.." 2) "..getCreatureName("Trigore the Lasher", 3652)..L_PAREN..RARE..R_PAREN, 10004 },
+		{ WHIT.." 3) "..getCreatureName("Boahn", 3672)..L_PAREN..RARE..R_PAREN, 10005 },
 	},
 	CF_WailingCaverns = {
 		ZoneName = { BZ["Wailing Caverns"] },
@@ -1295,17 +1291,17 @@ db.AtlasMaps = {
 		Module = "Atlas_ClassicWoW",
 		PrevMap = "CF_WailingCavernsEnt",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..L["Disciple of Naralex"], 10002 },
-		{ WHIT.." 2) "..getBossName("Lord Cobrahn", 475), 10003 }, -- 586
-		{ WHIT.." 3) "..getBossName("Lady Anacondra", 474), 10004 }, -- 585
-		{ WHIT.." 4) "..getBossName("Mutanus the Devourer", 481), 10005 }, -- 592
-		{ WHIT.." 5) "..getBossName("Kresh", 477)..L_PAREN..VARIES..R_PAREN, 10006 }, -- 587
-		{ WHIT.." 6) "..getBossName("Lord Pythas", 476), 10007 }, -- 588
-		{ WHIT.." 7) "..getBossName("Skum", 478), 10008 }, -- 589
-		{ WHIT.." 8) "..getBossName("Lord Serpentis", 479)..L_PAREN..UPPER..R_PAREN, 10009 }, -- 590
-		{ WHIT.." 9) "..getBossName("Verdan the Everliving", 480)..L_PAREN..UPPER..R_PAREN, 10010 }, -- 591
-		{ WHIT..INDENT..L["Naralex"] },
-		{ WHIT.."10) "..getBossName("Deviate Faerie Dragon")..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10011 },
+		{ WHIT.." 1) "..getCreatureName("Disciple of Naralex", 3678), 10002 },
+		{ WHIT.." 2) "..getCreatureName("Lord Cobrahn", 3669), 10003 }, -- 586
+		{ WHIT.." 3) "..getCreatureName("Lady Anacondra", 3671), 10004 }, -- 585
+		{ WHIT.." 4) "..getCreatureName("Mutanus the Devourer", 3654), 10005 }, -- 592
+		{ WHIT.." 5) "..getCreatureName("Kresh", 3653)..L_PAREN..VARIES..R_PAREN, 10006 }, -- 587
+		{ WHIT.." 6) "..getCreatureName("Lord Pythas", 3670), 10007 }, -- 588
+		{ WHIT.." 7) "..getCreatureName("Skum", 3674), 10008 }, -- 589
+		{ WHIT.." 8) "..getCreatureName("Lord Serpentis", 3673)..L_PAREN..UPPER..R_PAREN, 10009 }, -- 590
+		{ WHIT.." 9) "..getCreatureName("Verdan the Everliving", 5775)..L_PAREN..UPPER..R_PAREN, 10010 }, -- 591
+		{ WHIT..INDENT..getCreatureName("Naralex", 3679) },
+		{ WHIT.."10) "..getCreatureName("Deviate Faerie Dragon", 5912)..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10011 },
 	},
 	CL_ZulFarrak = {
 		ZoneName = { BZ["Zul'Farrak"] },
@@ -1317,26 +1313,26 @@ db.AtlasMaps = {
 		WorldMapID = 209,
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getBossName("Antu'sul", 484), 484 }, -- 595
-		{ WHIT.." 2) "..getBossName("Theka the Martyr", 485), 485 }, -- 596
-		{ WHIT.." 3) "..getBossName("Witch Doctor Zum'rah", 486), 486 }, -- 597
-		{ WHIT..INDENT..L["Zul'Farrak Dead Hero"] },
-		{ WHIT.." 4) "..getBossName("Nekrum Gutchewer") }, -- 598
-		{ WHIT..INDENT..getBossName("Shadowpriest Sezz'ziz") }, -- 599
-		{ WHIT..INDENT..getBossName("Dustwraith")..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10003 },
-		{ WHIT.." 5) "..getBossName("Sergeant Bly") },
-		{ WHIT..INDENT..L["Weegli Blastfuse"] },
-		{ WHIT..INDENT..getBossName("Murta Grimgut") },
-		{ WHIT..INDENT..L["Raven"] },
-		{ WHIT..INDENT..getBossName("Oro Eyegouge") },
-		{ WHIT..INDENT..getBossName("Sandfury Executioner") },
-		{ WHIT.." 6) "..getBossName("Hydromancer Velratha", 482), 482 }, -- 593
-		{ WHIT..INDENT..getBossName("Gahz'rilla", 483)..L_PAREN..ALC["Summon"]..R_PAREN, 483 }, -- 594
-		{ WHIT..INDENT..L["Elder Wildmane"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10005 },
-		{ WHIT.." 7) "..getBossName("Chief Ukorz Sandscalp", 489), 489 }, -- 600
-		{ WHIT..INDENT..getBossName("Ruuzlu") },
-		{ WHIT.." 8) "..getBossName("Zerillis")..L_PAREN..RARE..COMMA..WANDERS..R_PAREN, 10004 },
-		{ WHIT.." 9) "..getBossName("Sandarr Dunereaver")..L_PAREN..RARE..R_PAREN, 10002 },
+		{ WHIT.." 1) "..getCreatureName("Antu'sul", 8127), 484 }, -- 595
+		{ WHIT.." 2) "..getCreatureName("Theka the Martyr", 7272), 485 }, -- 596
+		{ WHIT.." 3) "..getCreatureName("Witch Doctor Zum'rah", 7271), 486 }, -- 597
+		{ WHIT..INDENT..getCreatureName("Zul'Farrak Dead Hero", 7276) },
+		{ WHIT.." 4) "..getCreatureName("Nekrum Gutchewer", 7796) }, -- 598
+		{ WHIT..INDENT..getCreatureName("Shadowpriest Sezz'ziz", 7275) }, -- 599
+		{ WHIT..INDENT..getCreatureName("Dustwraith", 10081)..L_PAREN..RARE..COMMA..VARIES..R_PAREN, 10003 },
+		{ WHIT.." 5) "..getCreatureName("Sergeant Bly", 7604) },
+		{ WHIT..INDENT..getCreatureName("Weegli Blastfuse", 7607) },
+		{ WHIT..INDENT..getCreatureName("Murta Grimgut", 7608) },
+		{ WHIT..INDENT..getCreatureName("Raven", 7605) },
+		{ WHIT..INDENT..getCreatureName("Oro Eyegouge", 7606) },
+		{ WHIT..INDENT..getCreatureName("Sandfury Executioner", 7274) },
+		{ WHIT.." 6) "..getCreatureName("Hydromancer Velratha", 7795), 482 }, -- 593
+		{ WHIT..INDENT..getCreatureName("Gahz'rilla", 7273)..L_PAREN..SUMMON..R_PAREN, 483 }, -- 594
+		{ WHIT..INDENT..getCreatureName("Elder Wildmane", 15578)..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10005 },
+		{ WHIT.." 7) "..getCreatureName("Chief Ukorz Sandscalp", 7267), 489 }, -- 600
+		{ WHIT..INDENT..getCreatureName("Ruuzlu", 7797) },
+		{ WHIT.." 8) "..getCreatureName("Zerillis", 10082)..L_PAREN..RARE..COMMA..WANDERS..R_PAREN, 10004 },
+		{ WHIT.." 9) "..getCreatureName("Sandarr Dunereaver", 10080)..L_PAREN..RARE..R_PAREN, 10002 },
 	},
 }
 
@@ -1475,16 +1471,16 @@ db.AtlasMaps_NPC_DB = {
 	},
 	CF_MoltenCore = {
 		{ "A", 10001, 93, 142 }, -- blue
-		{ "1", 1519, 353, 214 }, -- white
-		{ "2", 1520, 384, 133 }, -- white
-		{ "3", 1521, 135, 261 }, -- white
-		{ "4", 1522, 120, 364 }, -- white
-		{ "5", 1523, 272, 409 }, -- white
-		{ "6", 1524, 301, 367 }, -- white
-		{ "7", 1526, 369, 313 }, -- white
-		{ "8", 1525, 457, 412 }, -- white
-		{ "9", 1527, 456, 324 }, -- white
-		{ "10", 1528, 281, 289 }, -- white
+		{ "1", 12118, 353, 214 }, -- white
+		{ "2", 11982, 384, 133 }, -- white
+		{ "3", 12259, 135, 261 }, -- white
+		{ "4", 12057, 120, 364 }, -- white
+		{ "5", 12264, 272, 409 }, -- white
+		{ "6", 12056, 301, 367 }, -- white
+		{ "7", 11988, 369, 313 }, -- white
+		{ "8", 12098, 457, 412 }, -- white
+		{ "9", 12018, 456, 324 }, -- white
+		{ "10", 11502, 281, 289 }, -- white
 	},
 	CF_RuinsofLordaeron = {
 		{ "A", 10001, 324, 87 },
@@ -1514,7 +1510,7 @@ db.AtlasMaps_NPC_DB = {
 		{ "3", 10004, 424, 233 }, -- white
 		{ "4", 10005, 477, 259 }, -- white
 		{ "5", 10006, 77, 154 }, -- white
-		{ "6", 10017, 119, 223 }, -- white
+		{ "6", 1007, 119, 223 }, -- white
 	},
 	--************************************************
 	-- Kalimdor Instances (Classic)
@@ -1576,11 +1572,11 @@ db.AtlasMaps_NPC_DB = {
 	},
 	CF_MaraudonB = {
 		{ "C", 10001, 184, 154 }, -- blue
-		{ "8", 10002, 301, 197 }, -- white
-		{ "9", 10003, 390, 305 }, -- white
-		{ "10", 10004, 249, 370 }, -- white
-		{ "11", 10005, 156, 387 }, -- white
-		{ "12", 10006, 399, 476 }, -- white
+		{ "8", 10011, 301, 197 }, -- white
+		{ "9", 10012, 390, 305 }, -- white
+		{ "10", 10013, 249, 370 }, -- white
+		{ "11", 10014, 156, 387 }, -- white
+		{ "12", 10015, 399, 476 }, -- white
 	},
 	CL_OnyxiasLair = {
 		{ "A", 10001, 91, 68 },
@@ -1592,7 +1588,14 @@ db.AtlasMaps_NPC_DB = {
 		{ "2", 10003, 266, 201 },
 		{ "2", 10003, 422, 281 },
 		{ "2", 10003, 296, 281 },
-		{ "3", 10004, 359, 141 },
+		{ "3", 10184, 359, 141 },
+	},
+	CF_RagefireChasm = {
+		{ "A", 10001, 337, 26 },
+		{ "1", 10002, 362, 272 },
+		{ "2", 10003, 175, 299 },
+		{ "3", 10004, 130, 437 },
+		{ "4", 10005, 185, 463 },
 	},
 	CF_RazorfenDowns = {
 		{ "A", 10001, 24, 148 }, -- blue
@@ -1615,13 +1618,6 @@ db.AtlasMaps_NPC_DB = {
 		{ "7", 10008, 128, 171 }, -- white
 		{ "8", 10009, 191, 169 }, -- white
 		{ "9", 10010, 260, 230 }, -- white
-	},
-	CF_RagefireChasm = {
-		{ "A", 10001, 337, 26 },
-		{ "1", 10002, 362, 272 },
-		{ "2", 10003, 175, 299 },
-		{ "3", 10004, 130, 437 },
-		{ "4", 10005, 185, 463 },
 	},
 	CF_WailingCavernsEnt = {
 		{ "A", 10001, 47, 406 }, -- blue

@@ -97,6 +97,15 @@ if L then
 	L["Gomora the Bloodletter"] = "피를 부르는 고모라"
 	L["Captain Wyrmak"] = "군주 웜막"
 
+	--Zul'Gurub
+	L["Bat"] = "박쥐"
+	L["Snake"] = "뱀"
+	L["Spider"] = "거미"
+	L["Raptor"] = "랩터"
+	L["Tiger"] = "호랑이"
+	L["Panther"] = "표범"
+	L["Undead"] = "언데드"
+
 --************************************************
 -- Kalimdor Instances (Classic)
 --************************************************

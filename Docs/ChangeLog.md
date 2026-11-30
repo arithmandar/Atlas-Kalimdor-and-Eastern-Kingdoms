@@ -6,6 +6,12 @@
 
 # Change Log
 
+## v1.54.07 (Nov. 30, 2026)
+- Forever:
+  - changed the id of the Deathless Marrow boss
+  - removed redundant CF_TheDrownedCity
+- updated map data to use the Atlas:GetCreatureName() function for boss and creature names
+
 ## v1.54.06 (Nov. 25, 2026)
 - Locale updates: sync with the translation from CurseForge localization database
 - Forever:

@@ -98,6 +98,10 @@ local UPPER = ALC["Upper"]
 local CONNECTION = ALC["Connection"]
 local RARE = ALC["Rare"]
 local RANDOM = ALC["Random"]
+local SUMMON = ALC["Summon"]
+local VARIES = ALC["Varies"]
+local HYPHEN = ALC["Hyphen"]
+local OPTIONAL = ALC["Optional"]
 
 db.AtlasMaps = {
 --************************************************
@@ -149,7 +153,7 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..getCreatureName("Grizzle", 9028)..L_PAREN..RANDOM..R_PAREN },
 		{ WHIT..INDENT..getCreatureName("Hedrum the Creeper", 9032)..L_PAREN..RANDOM..R_PAREN },
 		{ WHIT..INDENT..getCreatureName("Ok'thor the Breaker", 9030)..L_PAREN..RANDOM..R_PAREN },
-		{ WHIT..INDENT..getCreatureName("Theldren", 16059)..L_PAREN..ALC["Summon"]..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Theldren", 16059)..L_PAREN..SUMMON..R_PAREN },
 		{ WHIT..INDENT..getCreatureName("Lefty", 16049) },
 		{ WHIT..INDENT..getCreatureName("Malgen Longspear", 16095) },
 		{ WHIT..INDENT..getCreatureName("Gnashjaw", 16095) },
@@ -212,8 +216,8 @@ db.AtlasMaps = {
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.."B) "..BZ["Blackrock Spire"]..L_PAREN..UPPER..R_PAREN },
 		{ BLUE.."C-F) "..CONNECTION },
-		{ WHIT.." 1) "..getBossName("Vaelan") },
-		{ WHIT.." 2) "..getBossName("Warosh") },
+		{ WHIT.." 1) "..getCreatureName("Vaelan", 10296), 10296 },
+		{ WHIT.." 2) "..getCreatureName("Warosh", 10799), 10799 },
 		{ WHIT..INDENT..L["Elder Stonefort"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10012 },
 		{ WHIT.." 3) "..L["Roughshod Pike"] },
 		{ WHIT.." 4) "..getBossName("Spirestone Butcher")..L_PAREN..RARE..R_PAREN, 10006 },
@@ -222,10 +226,10 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..getBossName("Spirestone Lord Magus")..L_PAREN..RARE..R_PAREN },
 		{ WHIT.." 7) "..getBossName("Shadow Hunter Vosh'gajin", 389), 389 },
 		{ WHIT..INDENT..L["Fifth Mosh'aru Tablet"] },
-		{ WHIT.." 8) "..L["Bijou"] },
+		{ WHIT.." 8) "..getCreatureName("Bijou", 10257), 10257 },
 		{ WHIT.." 9) "..getBossName("War Master Voone", 390), 390 },
 		{ WHIT..INDENT..L["Sixth Mosh'aru Tablet"] },
-		{ WHIT..INDENT..getBossName("Mor Grayhoof")..L_PAREN..ALC["Summon"]..R_PAREN },
+		{ WHIT..INDENT..getCreatureName("Mor Grayhoof", 16080)..L_PAREN..SUMMON..R_PAREN },
 		{ WHIT.."10) "..L["Bijou's Belongings"] },
 		{ WHIT.."11) "..L["Human Remains"] },
 		{ WHIT..INDENT..L["Unfired Plate Gauntlets"]..L_PAREN..ALC["Lower"]..R_PAREN },

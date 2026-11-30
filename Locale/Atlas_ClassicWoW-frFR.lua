@@ -97,6 +97,15 @@ if L then
 	L["Gomora the Bloodletter"] = "Gomora le Saigneur"
 	L["Captain Wyrmak"] = "Capitaine Wyrmak"
 
+	--Zul'Gurub
+	L["Bat"] = "Chauve-souris"
+	L["Snake"] = "Serpent"
+	L["Spider"] = "Araignée"
+	L["Raptor"] = "Raptor"
+	L["Tiger"] = "Tigre"
+	L["Panther"] = "Panthère"
+	L["Undead"] = "Mort-vivant"
+
 --************************************************
 -- Kalimdor Instances (Classic)
 --************************************************

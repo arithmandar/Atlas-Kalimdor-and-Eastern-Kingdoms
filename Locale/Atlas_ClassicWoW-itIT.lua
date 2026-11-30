@@ -27,5 +27,12 @@ local AceLocale = LibStub:GetLibrary("AceLocale-3.0")
 local L = AceLocale:NewLocale("Atlas_ClassicWoW", "itIT", false)
 
 if L then
-
+	--Zul'Gurub
+	L["Bat"] = "Pipistrello"
+	L["Snake"] = "Serpente"
+	L["Spider"] = "Ragno"
+	L["Raptor"] = "Raptor"
+	L["Tiger"] = "Tigre"
+	L["Panther"] = "Pantera"
+	L["Undead"] = "Non morto"
 end

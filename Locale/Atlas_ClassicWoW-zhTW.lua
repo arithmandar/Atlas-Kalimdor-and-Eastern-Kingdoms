@@ -3,7 +3,7 @@
 	Atlas, a World of Warcraft instance map browser
 	Copyright 2005 ~ 2010 - Dan Gilbert <dan.b.gilbert@gmail.com>
 	Copyright 2010 - Lothaer <lothayer@gmail.com>, Atlas Team
-	Copyright 2011 ~ 2026 - Arith Hsu, Atlas Team 
+	Copyright 2011 ~ 2026 - Arith Hsu, Atlas Team
 
 	This file is part of Atlas.
 
@@ -55,11 +55,11 @@ if L then
 	L["ZF"] = "ZF/祖法" -- Zul'Farrak 祖爾法拉克
 	L["SM"] = "血色修道院"
 	L["VC"] = "VC/死礦"
-	
+
 --************************************************
 -- Instance Entrance Maps
 --************************************************
-	-- Blackrock Mountain (Entrance)	
+	-- Blackrock Mountain (Entrance)
 	L["Bodley"] = "布德利"
 	L["Orb of Command"] = "命令寶珠"
 	L["Scarshield Quartermaster <Scarshield Legion>"] = "裂盾軍需官"
@@ -68,31 +68,31 @@ if L then
 
 	-- Blackrock Depths
 	L["Abandoned Mole Machine"] = "棄置的鑽地機"
-	
-	--Dire Maul (Entrance)	
+
+	--Dire Maul (Entrance)
 	L["Dire Pool"] = "厄運之池"
 	L["Dire Maul Arena"] = "厄運競技場"
 	L["Elder Mistwalker"] = "霧行長者"
-		
-	--Gnomeregan (Entrance)	
+
+	--Gnomeregan (Entrance)
 	L["Torben Zapblast <Teleportation Specialist>"] = "托爾班·速轟 <傳送專家>"
 	L["Transpolyporter"] = "傳送器"
 	L["Sprok <Away Team>"] = "斯普洛克"
 	L["Matrix Punchograph 3005-A"] = "矩陣式打孔電腦 3005-A"
 	L["Namdo Bizzfizzle <Engineering Supplies>"] = "納姆杜"
 	L["Techbot"] = "尖端機器人"
-		
-	--Maraudon (Entrance)	
+
+	--Maraudon (Entrance)
 	L["The Nameless Prophet"] = "無名預言者"
 	L["Cursed Centaur"] = "被詛咒的半人馬"
 	L["Kherrah"] = "凱拉"
-		
+
 	L["Kolk <The First Kahn>"] = "考爾克 <第一可汗>"
 	L["Gelk <The Second Kahn>"] = "吉爾克 <第二可汗>"
 	L["Magra <The Third Kahn>"] = "瑪格拉 <第三可汗>"
 	L["Cavindra"] = "凱雯德拉"
-	
-	--Sunken Temple (Entrance)	
+
+	--Sunken Temple (Entrance)
 	L["Priestess Udum'bra"] = "女祭師烏丹姆布拉"
 	L["Gomora the Bloodletter"] = "『放血者』高摩拉"
 	L["Captain Wyrmak"] = "維爾瑪克隊長"
@@ -110,7 +110,7 @@ if L then
 -- Kalimdor Instances (Classic)
 --************************************************
 
-	--Blackfathom Deeps	
+	--Blackfathom Deeps
 	L["Ghamoo-ra"] = "加摩拉"
 	L["Lady Sarevess"] = "薩利維絲女士"
 	L["Gelihast"] = "格里哈斯特"
@@ -119,7 +119,7 @@ if L then
 	L["Twilight Lord Kelris"] = "暮光領主克爾里斯"
 	L["Old Serra'kis"] = "瑟拉吉斯"
 	L["Aku'mai"] = "阿庫麥爾"
-		
+
 	L["Lord Roccor"] = "洛考爾領主"
 	L["Bael'Gar"] = "貝爾加"
 	L["Houndmaster Grebmar"] = "馴犬者格雷布瑪爾"
@@ -149,8 +149,8 @@ if L then
 	L["Altar of Blood"] = "血祭談"
 	L["Fire of Aku'mai"] = "阿庫麥爾之火"
 	L["Spoils of Blackfathom"] = "黑澗之寶"
-		
-	--Dire Maul (East)	
+
+	--Dire Maul (East)
 	L["Pusillin"] = "普希林"
 	L["Lethtendris"] = "蕾瑟塔蒂絲"
 	L["Hydrospawn"] = "海多斯博恩"
@@ -175,8 +175,8 @@ if L then
 	L["Druid of the Talon"] = "猛禽德魯伊"
 	L["Stonemaul Ogre"] = "石槌巨魔"
 	L["Knot Thimblejack"] = "諾特·希姆加克"
-		
-	--Dire Maul (West)	
+
+	--Dire Maul (West)
 	L["Tendris Warpwood"] = "特迪斯·扭木"
 	L["Magister Kalendris"] = "卡雷迪斯鎮長"
 	L["Tsu'zee"] = "蘇斯"
@@ -196,8 +196,8 @@ if L then
 	L["Lorekeeper Kildrath"] = "博學者基爾達斯"
 	L["Lorekeeper Mykos"] = "博學者麥庫斯"
 	L["Shen'dralar Provisioner"] = "辛德拉聖職者"
-		
-	--Maraudon	
+
+	--Maraudon
 	L["Noxxion"] = "諾克賽恩"
 	L["Razorlash"] = "銳刺鞭笞者"
 	L["Lord Vyletongue"] = "維利塔恩領主"
@@ -205,30 +205,30 @@ if L then
 	L["Landslide"] = "蘭斯利德"
 	L["Tinkerer Gizlock"] = "工匠吉茲洛克"
 	L["Rotgrip"] = "洛特格里普"
-	L["Princess Theradras"] = "瑟萊德絲公主"	
+	L["Princess Theradras"] = "瑟萊德絲公主"
 	L["Elder Splitrock"] = "劈石長者"
 	L["Celebras the Redeemed"] = "贖罪的塞雷布拉斯"
 	L["Veng (The Fifth Khan)"] = "溫格 <第五可汗>"
 	L["Maraudos (The Fourth Khan)"] = "瑪拉多斯 <第四可汗>"
 	L["Meshlok the Harvester"] = "收割者麥什洛克"
-		
-	--OnyxiasLair	
+
+	--OnyxiasLair
 	L["Drakefire Amulet"] = "龍火護符"
 	L["Onyxian Warders"] = "奧妮克希亞守衛"
 	L["Whelp Eggs"] = "雛龍蛋"
 	L["Onyxia"] = "奧妮克希亞"
-		
-	--Ragefire Chasm	
+
+	--Ragefire Chasm
 	L["Taragaman the Hungerer"] = "『飢餓者』塔拉加曼"
 	L["Oggleflint"] = "奧格弗林特"
 	L["Jergosh the Invoker"] = "『塑能師』耶戈什"
 	L["Bazzalan"] = "巴札蘭"
-		
+
 	L["Commander Bagran"] = "指揮官巴格仁"
 	L["Invoker Xorenth"] = "塑能師索倫斯"
 	L["Scout Cage"] = "斥侯牢籠"
-		
-	--Razorfen Downs	
+
+	--Razorfen Downs
 	L["Tuten'kash"] = "圖特卡什"
 	L["Plaguemaw the Rotting"] = "腐爛的普雷莫爾"
 	L["Mordresh Fire Eye"] = "火眼莫德雷斯"
@@ -238,8 +238,8 @@ if L then
 	L["Koristrasza"] = "柯莉史卓莎"
 	L["Amnennar's Phylactery"] = "亞門納爾的骨匣"
 	L["Henry Stern"] = "亨利·斯特恩"
-		
-	--Razorfen Kraul	
+
+	--Razorfen Kraul
 	L["Roogug"] = "魯古格"
 	L["Aggem Thorncurse"] = "阿格姆"
 	L["Death Speaker Jargba"] = "亡語者賈格巴"
@@ -250,8 +250,8 @@ if L then
 	L["Spirit of Agamaggan <Ancient>"] = "阿迦瑪甘之靈 <先祖>"
 	L["Blind Hunter"] = "盲眼獵手"
 	L["Earthcaller Halmgar"] = "喚地者哈穆加"
-		
-	--Ruins of Ahn'Qiraj	
+
+	--Ruins of Ahn'Qiraj
 	L["Kurinnaxx"] = "庫林納克斯"
 	L["General Rajaxx"] = "拉賈克斯將軍"
 	L["Moam"] = "莫阿姆"
@@ -268,8 +268,8 @@ if L then
 	L["Colonel Zerran"] = "澤朗上校"
 	L["Safe Room"] = "安全的空間"
 	L["Lieutenant General Andorov"] = "安多洛夫中將"
-		
-	--Shadowfang Keep	
+
+	--Shadowfang Keep
 	L["Rethilgore"] = "雷希戈爾"
 	L["Fel Steed"] = "地獄戰馬"
 	L["Shadow Charger"] = "暗影軍馬"
@@ -285,8 +285,8 @@ if L then
 	L["Sorcerer Ashcrombe"] = "巫士阿克魯比"
 	L["Odo the Blindwatcher"] = "『盲眼守衛』奧杜"
 	L["Fel Steed"] = "地獄戰馬"
-		
-	--Temple of Ahn'Qiraj	
+
+	--Temple of Ahn'Qiraj
 	L["The Prophet Skeram"] = "預言者斯克拉姆"
 	L["Battleguard Sartura"] = "沙爾圖拉"
 	L["Fankriss the Unyielding"] = "頑強的范克里斯"
@@ -311,13 +311,13 @@ if L then
 	L["The Twin Emperors"] = "雙子帝王"
 	L["Emperor Vek'lor"] = "維克洛爾大帝"
 	L["Emperor Vek'nilash"] = "維克尼拉斯"
-		
-	--Wailing Caverns	
+
+	--Wailing Caverns
 	L["Ebru <Disciple of Naralex>"] = "厄布魯 <納拉雷克斯的侍徒>"
 	L["Nalpak <Disciple of Naralex>"] = "納爾派克 <納拉雷克斯的侍徒>"
 	L["Muyoh <Disciple of Naralex>"] = "繆幽 <納拉雷克斯的侍徒>"
 	L["Naralex"] = "納拉雷克斯"
-		
+
 	L["Kresh"] = "克雷什"
 	L["Lady Anacondra"] = "安娜科德拉"
 	L["Lord Cobrahn"] = "考布萊恩領主"
@@ -332,8 +332,8 @@ if L then
 	L["Trigore the Lasher"] = "『鞭笞者』特里高雷"
 	L["Boahn"] = "博艾恩"
 	L["Disciple of Naralex"] = "納拉雷克斯的信徒"
-		
-	--Zul'Farrak	
+
+	--Zul'Farrak
 	L["Antu'sul"] = "安圖蘇爾"
 	L["Theka the Martyr"] = "『殉教者』塞卡"
 	L["Witch Doctor Zum'rah"] = "巫醫·祖穆拉恩"
@@ -356,8 +356,8 @@ if L then
 	L["Oro Eyegouge"] = "奧羅"
 	L["Sandfury Executioner"] = "沙怒劊子手"
 	L["Gahz'rilla"] = "加茲瑞拉"
-		
-	--Naxxramas	
+
+	--Naxxramas
 	L["Archmage Tarsis Kir-Moldir"] = "大法師塔希斯·克摩地爾"
 	L["Mr. Bigglesworth"] = "畢勾沃斯先生"
 	L["Abomination Wing"] = "構造區"
@@ -385,7 +385,7 @@ if L then
 	L["Frostwyrm Lair"] = "冰霜巨龍的巢穴"
 	L["Sapphiron"] = "薩菲隆"
 	L["Kel'Thuzad"] = "科爾蘇加德"
-	
+
 
 --****************************
 -- Eastern Kingdoms Instances (Classic)
@@ -465,7 +465,7 @@ if L then
 	L["Emperor Dagran Thaurissan"] = "達格蘭·索瑞森大帝"
 	L["Princess Moira Bronzebeard"] = "茉艾拉·銅鬚公主"
 	L["Overmaster Pyron"] = "征服者派隆"
-	--Blackrock Spire (Lower)	
+	--Blackrock Spire (Lower)
 	L["Highlord Omokk"] = "歐莫克大王"
 	L["Shadow Hunter Vosh'gajin"] = "暗影獵手沃許加斯"
 	L["War Master Voone"] = "指揮官沃恩"
@@ -497,8 +497,8 @@ if L then
 	L["Unfired Plate Gauntlets"] = "未淬火的鎧甲護手"
 	L["Spirestone Butcher"] = "尖石屠夫"
 	L["Spirestone Battle Lord"] = "尖石戰鬥統帥"
-		
-	--Blackrock Spire (Upper)	
+
+	--Blackrock Spire (Upper)
 	L["Pyroguard Emberseer"] = "烈焰衛士艾博希爾"
 	L["Warchief Rend Blackhand"] = "大酋長雷德·黑手"
 	L["Gyth"] = "蓋斯"
@@ -515,8 +515,8 @@ if L then
 	L["Jed Runewatcher"] = "傑德"
 	L["Goraluk Anvilcrack"] = "古拉魯克"
 	L["Lord Valthalak"] = "瓦薩拉克"
-		
-	--Blackwing Lair	
+
+	--Blackwing Lair
 	L["Razorgore the Untamed"] = "狂野的拉佐格爾"
 	L["Vaelastrasz the Corrupt"] = "墮落的瓦拉斯塔茲"
 	L["Broodlord Lashlayer"] = "龍領主勒西雷爾"
@@ -527,8 +527,8 @@ if L then
 	L["Nefarian"] = "奈法利安"
 	L["Orb of Domination"] = "統禦寶珠"
 	L["Master Elemental Shaper Krixix"] = "大元素師克里希克"
-		
-	--Deadmines	
+
+	--Deadmines
 	L["Marisa du'Paige"] = "瑪里莎·杜派格"
 	L["Brainwashed Noble"] = "被洗腦的貴族"
 	L["Foreman Thistlenettle"] = "工頭希斯耐特"
@@ -542,8 +542,8 @@ if L then
 	L["Edwin VanCleef"] = "艾德溫·范克里夫"
 	L["Cookie"] = "曲奇"
 	L["Defias Gunpowder"] = "迪菲亞火藥"
-	
-	--Gnomeregan	
+
+	--Gnomeregan
 	L["Grubbis"] = "格魯比斯"
 	L["Viscous Fallout"] = "粘性輻射塵"
 	L["Electrocutioner 6000"] = "電刑器6000型"
@@ -559,8 +559,8 @@ if L then
 	L["B.E Barechus <S.A.F.E.>"] = "怪怪頭 <S.A.F.E.>"
 	L["Face <S.A.F.E.>"] = "小白臉 <S.A.F.E.>"
 	L["Hann Ibal <S.A.F.E.>"] = "漢·泥巴 <S.A.F.E.>"
-		
-	--Molten Core	
+
+	--Molten Core
 	L["Lucifron"] = "魯西弗隆"
 	L["Magmadar"] = "瑪格曼達"
 	L["Gehennas"] = "基赫納斯"
@@ -571,8 +571,8 @@ if L then
 	L["Sulfuron Harbinger"] = "薩弗隆先驅者"
 	L["Majordomo Executus"] = "管理者埃克索圖斯"
 	L["Ragnaros"] = "拉格納羅斯"
-		
-	--Scholomance	
+
+	--Scholomance
 	L["Kirtonos the Herald"] = "傳令官基爾圖諾斯"
 	L["Jandice Barov"] = "詹迪斯·巴羅夫"
 	L["Rattlegore"] = "血骨傀儡"
@@ -589,8 +589,8 @@ if L then
 	L["Blood Steward of Kirtonos"] = "基爾圖諾斯的衛士"
 	L["Death Knight Darkreaver"] = "死亡騎士達克雷爾"
 	L["Kormok"] = "科爾莫克"
-		
-	--Stratholme - Crusader's Square	
+
+	--Stratholme - Crusader's Square
 	L["Fras Siabi"] = "弗拉斯·希亞比"
 	L["Skul"] = "斯庫爾"
 	L["Hearthsinger Forresten"] = "弗雷斯特恩"
@@ -623,13 +623,16 @@ if L then
 	L["Sothos"] = "索索斯"
 	L["Jarien"] = "賈林"
 	L["Aurius"] = "奧里克斯"
-		
-	--Stratholme - The Gauntlet	
+
+	--Stratholme - The Gauntlet
 	L["Elders' Square Postbox"] = "長者廣場郵箱"
 	L["Archmage Angela Dosantos <Brotherhood of the Light>"] = "大法師安琪拉·多桑杜 <聖光兄弟會>"
 	L["Crusade Commander Korfax <Brotherhood of the Light>"] = "『聖光勇士』柯菲斯 <聖光兄弟會>"
-		
-	--The Stockade	
+
+	L["Main Gate"] = "正門"
+	L["Service Entrance"] = "僕從入口"
+
+	--The Stockade
 	L["Targorr the Dread"] = "可怕的塔高爾"
 	L["Kam Deepfury"] = "卡姆·深怒"
 	L["Hamhock"] = "哈姆霍克"
@@ -639,8 +642,8 @@ if L then
 	L["Rifle Commander Coe"] = "步槍指揮官寇伊"
 	L["Warden Thelwater"] = "典獄官塞爾沃特"
 	L["Nurse Lillian"] = "護士莉蓮"
-		
-	--The Sunken Temple	
+
+	--The Sunken Temple
 	L["Atal'ai Defenders"] = "阿塔萊捍衛者"
 	L["Atal'alarion"] = "阿塔拉利恩"
 	L["Dreamscythe"] = "德姆塞卡爾"
@@ -658,8 +661,8 @@ if L then
 	L["Zekkis"] = "澤基斯"
 	L["Altar of Hakkar"] = "哈卡祭壇"
 	L["Spawn of Hakkar"] = "哈卡的後代"
-		
-	-- Scarlet Monastery	
+
+	-- Scarlet Monastery
 	L["Interrogator Vishas"] = "審訊員韋沙斯"
 	L["Bloodmage Thalnos"] = "血法師薩爾諾斯"
 	L["Azshir the Sleepless"] = "不眠的艾希爾"
@@ -672,12 +675,12 @@ if L then
 	L["Scarlet Commander Mograine"] = "血色十字軍指揮官莫格萊尼"
 	L["High Inquisitor Whitemane"] = "高等審判官懷特邁恩"
 	L["High Inquisitor Fairbanks"] = "高等審判官法爾班克斯"
-		
+
 	L["Cathedral"] = "大教堂"
 	L["Armory"] = "軍械庫"
 	L["Library"] = "圖書館"
-		
-	--Uldaman	
+
+	--Uldaman
 	L["Revelosh"] = "魯維羅什"
 	L["Baelog"] = "巴爾洛戈"
 	L["Ironaya"] = "艾隆納亞"
@@ -686,7 +689,7 @@ if L then
 	L["Galgann Firehammer"] = "加加恩·火錘"
 	L["Grimlok"] = "格瑞姆洛克"
 	L["Archaedas"] = "阿札達斯"
-		
+
 	L["Baelog's Chest"] = "巴爾洛戈的箱子"
 	L["Kand Sandseeker <Explorer's League>"] = "坎德·覓沙 <探險者協會>"
 	L["Lead Prospector Durdin <Explorer's League>"] = "首席勘察員杜爾丁 <探險者協會>"
@@ -702,7 +705,7 @@ if L then
 	L["Shadowforge Cache"] = "暗影熔爐地窖"
 	L["Eric \"The Swift\""] = "『迅捷』艾利克"
 	L["Olaf"] = "奧拉夫"
-		
+
 	L["Hammertoe Grez"] = "鐵趾格雷茲"
 	L["Magregan Deepshadow"] = "馬格雷甘·深影"
 	L["Tablet of Ryun'Eh"] = "雷烏納石板"
@@ -732,8 +735,8 @@ if L then
 	L["Jin'do the Hexxer"] = "妖術師金度"
 	L["Hakkar"] = "哈卡"
 	L["Muddy Churning Waters"] = "混濁的水"
-	
-	-- Classic	
+
+	-- Classic
 	L["Lothos Riftwaker"] = "洛索斯·天痕"
 	L["Summoner's Tomb"] = "召喚師之墓"
 	L["Gnome"] = "Gnome/諾姆"

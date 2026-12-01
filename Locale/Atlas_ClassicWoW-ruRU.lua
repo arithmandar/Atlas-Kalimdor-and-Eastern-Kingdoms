@@ -628,6 +628,9 @@ if L then
 	L["Archmage Angela Dosantos <Brotherhood of the Light>"] = "Верховный маг Анджела Досантос <Братство Света>"
 	L["Crusade Commander Korfax <Brotherhood of the Light>"] = "Командир рыцарей Корфакс <Братство Света>"
 
+	L["Main Gate"] = "Главные ворота"
+	L["Service Entrance"] = "Черный ход"
+
 	--The Stockade
 	L["Targorr the Dread"] = "Таргорр Ужасный"
 	L["Kam Deepfury"] = "Кам Гневливый"

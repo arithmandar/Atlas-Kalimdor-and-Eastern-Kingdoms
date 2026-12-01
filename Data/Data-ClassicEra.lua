@@ -532,8 +532,8 @@ db.AtlasMaps = {
 		ActivityID = { 2, 816, 1603 },
 		Module = "Atlas_ClassicWoW",
 		{ ORNG..ALC["Key"]..COLON..L["Various Postbox Keys"]..L_PAREN..getCreatureName("Postmaster Malown", 11143)..R_PAREN },
-		{ BLUE.." A) "..ENTRANCE..L_PAREN..ALC["Front"]..R_PAREN },
-		{ BLUE.." B) "..ENTRANCE..L_PAREN..ALC["Side"]..R_PAREN },
+		{ BLUE.." A) "..ENTRANCE..L_PAREN..L["Main Gate"]..R_PAREN },
+		{ BLUE.." B) "..ENTRANCE..L_PAREN..L["Service Entrance"]..R_PAREN },
 		{ WHIT.." 1) "..getCreatureName("Skul", 10393)..L_PAREN..RARE..R_PAREN }, -- 2799
 		{ WHIT..INDENT..getCreatureName("Stratholme Courier", 11082), 10002 },
 		{ WHIT..INDENT..L["Fras Siabi"] },

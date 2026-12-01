@@ -35,4 +35,8 @@ if L then
 	L["Tiger"] = "Tigre"
 	L["Panther"] = "Pantera"
 	L["Undead"] = "Non morto"
+
+	--Stratholme
+	L["Main Gate"] = "Cancello principale"
+	L["Service Entrance"] = "Ingresso di servizio"
 end

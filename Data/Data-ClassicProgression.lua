@@ -45,6 +45,9 @@ local BZ = Atlas_GetLocaleLibBabble("LibBabble-SubZone-3.0")
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
 local ALC = LibStub("AceLocale-3.0"):GetLocale("Atlas")
 
+local faction = UnitFactionGroup("player")
+local isAlliance = (faction == "Alliance")
+
 ---@type AtlasDataModule
 local addon = Atlas:GetModule(private.module_name)
 
@@ -102,11 +105,12 @@ local SUMMON = ALC["Summon"]
 local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
 local OPTIONAL = ALC["Optional"]
+local ITEM = ALC["Item: "]
 
 db.AtlasMaps = {
---************************************************
--- Eastern Kingdoms Instances (Classic)
---************************************************
+	--************************************************
+	-- Eastern Kingdoms Instances (Classic)
+	--************************************************
 	CL_BlackrockMountainEnt = {
 		ZoneName = { BZ["Blackrock Mountain"]..L_PAREN..ENTRANCE..R_PAREN },
 		Location = { BZ["Searing Gorge"]..SLASH..BZ["Burning Steppes"] },
@@ -220,10 +224,10 @@ db.AtlasMaps = {
 		{ WHIT.." 2) "..getCreatureName("Warosh", 10799), 10799 },
 		{ WHIT..INDENT..L["Elder Stonefort"]..L_PAREN..ALC["Lunar Festival"]..R_PAREN, 10012 },
 		{ WHIT.." 3) "..L["Roughshod Pike"] },
-		{ WHIT.." 4) "..getBossName("Spirestone Butcher")..L_PAREN..RARE..R_PAREN, 10006 },
+		{ WHIT.." 4) "..getCreatureName("Spirestone Butcher", 9219)..L_PAREN..RARE..R_PAREN, 10006 },
 		{ WHIT.." 5) "..getBossName("Highlord Omokk", 388), 388 },
-		{ WHIT.." 6) "..getBossName("Spirestone Battle Lord")..L_PAREN..RARE..R_PAREN, 10007 },
-		{ WHIT..INDENT..getBossName("Spirestone Lord Magus")..L_PAREN..RARE..R_PAREN },
+		{ WHIT.." 6) "..getCreatureName("Spirestone Battle Lord", 9218)..L_PAREN..RARE..R_PAREN, 10007 },
+		{ WHIT..INDENT..getCreatureName("Spirestone Lord Magus", 9217)..L_PAREN..RARE..R_PAREN },
 		{ WHIT.." 7) "..getBossName("Shadow Hunter Vosh'gajin", 389), 389 },
 		{ WHIT..INDENT..L["Fifth Mosh'aru Tablet"] },
 		{ WHIT.." 8) "..getCreatureName("Bijou", 10257), 10257 },
@@ -233,17 +237,17 @@ db.AtlasMaps = {
 		{ WHIT.."10) "..L["Bijou's Belongings"] },
 		{ WHIT.."11) "..L["Human Remains"] },
 		{ WHIT..INDENT..L["Unfired Plate Gauntlets"]..L_PAREN..ALC["Lower"]..R_PAREN },
-		{ WHIT.."12) "..getBossName("Bannok Grimaxe")..L_PAREN..RARE..R_PAREN, 10008 },
+		{ WHIT.."12) "..getCreatureName("Bannok Grimaxe", 9596)..L_PAREN..RARE..R_PAREN, 10008 },
 		{ WHIT.."13) "..getBossName("Mother Smolderweb", 391), 391 },
-		{ WHIT.."14) "..getBossName("Crystal Fang")..L_PAREN..RARE..R_PAREN, 10009 },
-		{ WHIT.."15) "..L["Urok's Tribute Pile"]..L_PAREN..ALC["Summon"]..R_PAREN, 392 },
-		{ WHIT..INDENT..getBossName("Urok Doomhowl")..L_PAREN..ALC["Summon"]..R_PAREN },
+		{ WHIT.."14) "..getCreatureName("Crystal Fang", 10376)..L_PAREN..RARE..R_PAREN, 10009 },
+		{ WHIT.."15) "..L["Urok's Tribute Pile"]..L_PAREN..SUMMON..R_PAREN, 392 },
+		{ WHIT..INDENT..getCreatureName("Urok Doomhowl", 10584)..L_PAREN..SUMMON..R_PAREN }, -- 271
 		{ WHIT.."16) "..getBossName("Quartermaster Zigris", 393), 393 },
 		{ WHIT.."17) "..getBossName("Halycon", 394), 394 },
 		{ WHIT..INDENT..getBossName("Gizrul the Slavener", 395), 395 },
-		{ WHIT.."18) "..getBossName("Ghok Bashguud")..L_PAREN..RARE..R_PAREN, 10010 },
+		{ WHIT.."18) "..getCreatureName("Ghok Bashguud", 9718)..L_PAREN..RARE..R_PAREN, 10010 },
 		{ WHIT.."19) "..getBossName("Overlord Wyrmthalak", 396), 396 },
-		{ GREN.." 1) "..getBossName("Burning Felguard")..L_PAREN..RARE..COMMA..ALC["Summon"]..R_PAREN, 10005 },
+		{ GREN.." 1) "..getCreatureName("Burning Felguard", 10263)..L_PAREN..RARE..COMMA..SUMMON..R_PAREN, 10005 },
 	},
 	CL_BlackrockSpireUpper = {
 		ZoneName = { BZ["Blackrock Mountain"]..COLON..BZ["Upper Blackrock Spire"] },
@@ -699,14 +703,14 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..getBossName("Olaf", 468, 3), 468 },
 		{ WHIT..INDENT..L["Baelog's Chest"] },
 		{ WHIT..INDENT..L["Conspicuous Urn"] },
-		{ WHIT.." 2) "..L["Remains of a Paladin"], 10004 },
+		{ WHIT.." 2) "..getCreatureName("Remains of a Paladin", 6912), 10004 },
 		{ WHIT.." 3) "..getBossName("Revelosh", 467), 10005 },
 		{ WHIT.." 4) "..getBossName("Ironaya", 469), 10006 },
 		{ WHIT.." 5) "..getBossName("Obsidian Sentinel", 748), 10007 },
 		{ WHIT.." 6) "..getBossName("Annora <Master Enchanter>"), 10008 },
 		{ WHIT.." 7) "..getBossName("Ancient Stone Keeper", 470), 10009 },
 		{ WHIT.." 8) "..getBossName("Galgann Firehammer", 471), 10010 },
-		{ WHIT..INDENT..L["Tablet of Will"] },
+		{ WHIT..INDENT..getItemTitlebyID(L["Tablet of Will"], 5824) },
 		{ WHIT..INDENT..L["Shadowforge Cache"] },
 		{ WHIT.." 9) "..getBossName("Grimlok", 472), 10011 },
 		{ WHIT.."10) "..getBossName("Archaedas", 473), 10012 },

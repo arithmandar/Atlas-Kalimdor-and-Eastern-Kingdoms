@@ -46,6 +46,9 @@ local BZ = Atlas_GetLocaleLibBabble("LibBabble-SubZone-3.0")
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
 local ALC = LibStub("AceLocale-3.0"):GetLocale("Atlas")
 
+local faction = UnitFactionGroup("player")
+local isAlliance = (faction == "Alliance")
+
 ---@type AtlasDataModule
 local addon = Atlas:GetModule(private.module_name)
 
@@ -108,6 +111,7 @@ local SUMMON = ALC["Summon"]
 local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
 local OPTIONAL = ALC["Optional"]
+local ITEM = ALC["Item: "]
 
 db.AtlasMaps = {
 	--************************************************
@@ -463,7 +467,7 @@ db.AtlasMaps = {
 		WorldMapID = 289,
 		ActivityID = { 2, 797 },
 		Module = "Atlas_ClassicWoW",
-		{ ORNG..ALC["Key"]..COLON..L["Blood of Innocents"]..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..getItemTitlebyID(L["Blood of Innocents"], 13523)..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
 		{ ORNG..ALC["Key"]..COLON..L["Divination Scryer"]..L_PAREN..getCreatureName("Death Knight Darkreaver", 14516)..R_PAREN },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B-C) "..ALC["Stairs"] },
@@ -618,12 +622,12 @@ db.AtlasMaps = {
 		ActivityID = { 2, 802 },
 		Module = "Atlas_ClassicWoW",
 		{ BLUE.." A) "..ENTRANCE, 10001 },
-		{ WHIT.." 1) "..getCreatureName("Targorr the Dread", 1696)..L_PAREN..VARIES..R_PAREN }, -- 2756
-		{ WHIT.." 2) "..getCreatureName("Kam Deepfury", 1666) }, -- 2757
-		{ WHIT.." 3) "..getCreatureName("Hamhock", 1717) }, -- 2758
-		{ WHIT.." 4) "..getCreatureName("Bazil Thredd", 1716) }, -- 2760
-		{ WHIT.." 5) "..getCreatureName("Dextren Ward", 1663) }, -- 2759
-		{ WHIT.." 6) "..getCreatureName("Bruegal Ironknuckle", 1720)..L_PAREN..RARE..R_PAREN },
+		{ WHIT.." 1) "..getCreatureName("Targorr the Dread", 1696)..L_PAREN..VARIES..R_PAREN, 10002 }, -- 2756
+		{ WHIT.." 2) "..getCreatureName("Kam Deepfury", 1666), 10003 }, -- 2757
+		{ WHIT.." 3) "..getCreatureName("Hamhock", 1717), 10004 }, -- 2758
+		{ WHIT.." 4) "..getCreatureName("Bazil Thredd", 1716), 10005 }, -- 2760
+		{ WHIT.." 5) "..getCreatureName("Dextren Ward", 1663), 10006 }, -- 2759
+		{ WHIT.." 6) "..getCreatureName("Bruegal Ironknuckle", 1720)..L_PAREN..RARE..R_PAREN, 10007 },
 	},
 	CL_TheSunkenTempleEnt = {
 		ZoneName = { BZ["Sunken Temple"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -711,14 +715,19 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..getCreatureName("Olaf", 6908) },
 		{ WHIT..INDENT..L["Baelog's Chest"] },
 		{ WHIT..INDENT..L["Conspicuous Urn"] },
-		{ WHIT.." 2) "..L["Remains of a Paladin"], 10004 },
+		{ WHIT.." 2) "..getCreatureName("Remains of a Paladin", 6912), 10004 },
+		{ isAlliance and
+			INDENT..QUESTS_COLON..getQuestTitlebyID("Find the Gems", 2201)
+			or
+			INDENT..QUESTS_COLON..getQuestTitlebyID("Translating the Journal", 2318)
+		},
 		{ WHIT.." 3) "..getCreatureName("Revelosh", 6910), 10005 }, -- 547
 		{ WHIT.." 4) "..getCreatureName("Ironaya", 7228), 10006 },
 		{ WHIT.." 5) "..getCreatureName("Obsidian Sentinel", 7023), 10007 },
 		{ WHIT.." 6) "..getCreatureName("Annora <Master Enchanter>", 11073), 10008 },
 		{ WHIT.." 7) "..getCreatureName("Ancient Stone Keeper", 7206), 10009 },
 		{ WHIT.." 8) "..getCreatureName("Galgann Firehammer", 7291), 10010 },
-		{ WHIT..INDENT..L["Tablet of Will"] },
+		{ WHIT..INDENT..getItemTitlebyID(L["Tablet of Will"], 5824) },
 		{ WHIT..INDENT..L["Shadowforge Cache"] },
 		{ WHIT.." 9) "..getCreatureName("Grimlok", 4854), 10011 },
 		{ WHIT.."10) "..getCreatureName("Archaedas", 2748), 10012 },

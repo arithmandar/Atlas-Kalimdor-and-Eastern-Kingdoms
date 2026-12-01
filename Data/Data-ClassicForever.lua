@@ -44,6 +44,9 @@ local BZ = Atlas_GetLocaleLibBabble("LibBabble-SubZone-3.0")
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
 local ALC = LibStub("AceLocale-3.0"):GetLocale("Atlas")
 
+local faction = UnitFactionGroup("player")
+local isAlliance = (faction == "Alliance")
+
 ---@type AtlasDataModule
 local addon = Atlas:GetModule(private.module_name)
 
@@ -101,6 +104,7 @@ local SUMMON = ALC["Summon"]
 local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
 local OPTIONAL = ALC["Optional"]
+local ITEM = ALC["Item: "]
 
 db.AtlasMaps = {
 	--************************************************
@@ -406,7 +410,7 @@ db.AtlasMaps = {
 		{ WHIT.." 4) "..getCreatureName("Durgen Dirgehammer", 261319), 3496 }, -- 261319
 		{ GREN.." 1') "..getCreatureName("Ghostly Attendant", 265002), 10002 }, -- 265002
 		{ INDENT..WHIT..QUESTS_COLON..getQuestTitlebyID(L["An Ancient Grudge"], 96395) },
-		{ GREN.." 2') "..getItemTitlebyID(L["Treaty of Understanding"], 281030), 281030, "Treaty of Understanding" }, -- itemID: 281030
+		{ GREN.." 2') "..ITEM..getItemTitlebyID(L["Treaty of Understanding"], 281030), 281030 }, -- itemID: 281030
 		{ INDENT..WHIT..QUESTS_COLON..getQuestTitlebyID(L["The Treaty of Understanding"], 98423) },
 	},
 	CF_KroldokStronghold = {
@@ -554,7 +558,7 @@ db.AtlasMaps = {
 		Acronym = L["Scholo"],
 		WorldMapID = 289,
 		Module = "Atlas_ClassicWoW",
-		{ ORNG..ALC["Key"]..COLON..L["Blood of Innocents"]..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..getItemTitlebyID(L["Blood of Innocents"], 13523)..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
 		{ ORNG..ALC["Key"]..COLON..L["Divination Scryer"]..L_PAREN..getCreatureName("Death Knight Darkreaver", 14516)..R_PAREN },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B-C) "..ALC["Stairs"] },
@@ -655,7 +659,6 @@ db.AtlasMaps = {
 		{ GREN.." 5') "..L["King's Square Postbox"] },
 		{ GREN.." 6') "..L["Fras Siabi's Postbox"] },
 		{ GREN..L["3rd Box Opened: Postmaster Malown"] }, -- 2798
-		-- We are missing Ezra Grimm's position, his dungeon encounter id is 2797
 	},
 	CL_TheDeadminesEnt = {
 		ZoneName = { BZ["The Deadmines"]..L_PAREN..ENTRANCE..R_PAREN },
@@ -794,14 +797,19 @@ db.AtlasMaps = {
 		{ WHIT..INDENT..getCreatureName("Olaf", 6908) },
 		{ WHIT..INDENT..L["Baelog's Chest"] },
 		{ WHIT..INDENT..L["Conspicuous Urn"] },
-		{ WHIT.." 2) "..L["Remains of a Paladin"], 10004 },
+		{ WHIT.." 2) "..getCreatureName("Remains of a Paladin", 6912), 10004 },
+		{ isAlliance and
+			INDENT..QUESTS_COLON..getQuestTitlebyID("Find the Gems", 2201)
+			or
+			INDENT..QUESTS_COLON..getQuestTitlebyID("Translating the Journal", 2318)
+		},
 		{ WHIT.." 3) "..getCreatureName("Revelosh", 6910), 10005 }, -- 547
 		{ WHIT.." 4) "..getCreatureName("Ironaya", 7228), 10006 },
 		{ WHIT.." 5) "..getCreatureName("Obsidian Sentinel", 7023), 10007 },
 		{ WHIT.." 6) "..getCreatureName("Annora <Master Enchanter>", 11073), 10008 },
 		{ WHIT.." 7) "..getCreatureName("Ancient Stone Keeper", 7206), 10009 },
 		{ WHIT.." 8) "..getCreatureName("Galgann Firehammer", 7291), 10010 },
-		{ WHIT..INDENT..L["Tablet of Will"] },
+		{ WHIT..INDENT..getItemTitlebyID(L["Tablet of Will"], 5824) },
 		{ WHIT..INDENT..L["Shadowforge Cache"] },
 		{ WHIT.." 9) "..getCreatureName("Grimlok", 4854), 10011 },
 		{ WHIT.."10) "..getCreatureName("Archaedas", 2748), 10012 },

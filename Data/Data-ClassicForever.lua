@@ -101,6 +101,7 @@ local SUMMON = ALC["Summon"]
 local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
 local OPTIONAL = ALC["Optional"]
+local ITEM = ALC["Item: "]
 
 db.AtlasMaps = {
 	--************************************************
@@ -406,7 +407,7 @@ db.AtlasMaps = {
 		{ WHIT.." 4) "..getCreatureName("Durgen Dirgehammer", 261319), 3496 }, -- 261319
 		{ GREN.." 1') "..getCreatureName("Ghostly Attendant", 265002), 10002 }, -- 265002
 		{ INDENT..WHIT..QUESTS_COLON..getQuestTitlebyID(L["An Ancient Grudge"], 96395) },
-		{ GREN.." 2') "..getItemTitlebyID(L["Treaty of Understanding"], 281030), 281030, "Treaty of Understanding" }, -- itemID: 281030
+		{ GREN.." 2') "..ITEM..getItemTitlebyID(L["Treaty of Understanding"], 281030), 281030 }, -- itemID: 281030
 		{ INDENT..WHIT..QUESTS_COLON..getQuestTitlebyID(L["The Treaty of Understanding"], 98423) },
 	},
 	CF_KroldokStronghold = {
@@ -554,7 +555,7 @@ db.AtlasMaps = {
 		Acronym = L["Scholo"],
 		WorldMapID = 289,
 		Module = "Atlas_ClassicWoW",
-		{ ORNG..ALC["Key"]..COLON..L["Blood of Innocents"]..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
+		{ ORNG..ALC["Key"]..COLON..getItemTitlebyID(L["Blood of Innocents"], 13523)..L_PAREN..getCreatureName("Kirtonos the Herald", 10506)..R_PAREN },
 		{ ORNG..ALC["Key"]..COLON..L["Divination Scryer"]..L_PAREN..getCreatureName("Death Knight Darkreaver", 14516)..R_PAREN },
 		{ BLUE.." A) "..ENTRANCE, 10001 },
 		{ BLUE.." B-C) "..ALC["Stairs"] },

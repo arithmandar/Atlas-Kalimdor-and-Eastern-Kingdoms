@@ -631,6 +631,9 @@ if L then
 	L["Archmage Angela Dosantos <Brotherhood of the Light>"] = "大法师安吉拉·杜萨图斯 <圣光兄弟会>"
 	L["Crusade Commander Korfax <Brotherhood of the Light>"] = "十字军指挥官科尔法克斯 <圣光兄弟会>"
 
+	L["Main Gate"] = "正门"
+	L["Service Entrance"] = "仆从入口"
+
 	--The Stockade
 	L["Targorr the Dread"] = "可怕的塔格尔"
 	L["Kam Deepfury"] = "卡姆·深怒"

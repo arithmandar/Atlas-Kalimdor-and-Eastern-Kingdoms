@@ -628,6 +628,9 @@ if L then
 	L["Archmage Angela Dosantos <Brotherhood of the Light>"] = "대마법사 안젤라 도산토스 <빛의 결사단>"
 	L["Crusade Commander Korfax <Brotherhood of the Light>"] = "십자군 사령관 코팩스 <빛의 결사단>"
 
+	L["Main Gate"] = "정문"
+	L["Service Entrance"] = "후문"
+
 	--The Stockade
 	L["Targorr the Dread"] = "흉악범 타고르"
 	L["Kam Deepfury"] = "캄 딥퓨리"

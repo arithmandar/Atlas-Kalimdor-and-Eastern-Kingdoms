@@ -107,6 +107,7 @@ local VARIES = ALC["Varies"]
 local HYPHEN = ALC["Hyphen"]
 local OPTIONAL = ALC["Optional"]
 local ITEM = ALC["Item: "]
+local QUESTS_COLON = QUESTS_LABEL..COLON
 
 db.AtlasMaps = {
 	--************************************************

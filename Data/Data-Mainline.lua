@@ -100,6 +100,7 @@ local CONNECTION = ALC["Connection"]
 local RARE = ALC["Rare"]
 local RANDOM = ALC["Random"]
 local HYPHEN = ALC["Hyphen"]
+local QUESTS_COLON = QUESTS_LABEL..COLON
 
 db.AtlasMaps = {
 --************************************************
